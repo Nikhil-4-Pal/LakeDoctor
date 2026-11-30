@@ -1,0 +1,2120 @@
+{
+  "schema_version": 1,
+  "kind": "benchmark_consolidated_report",
+  "passed": true,
+  "execution_authorized": false,
+  "evidence_sha256": {
+    "fixture": "1a1a3f9953054fb7d4dacf2f5bc2c6cc8e1a404f110c620e0be4cc9254864dc3",
+    "baselines": "5c0beb88e262ca8ca2555ab94865008e54b7d06825495359bf793d9d10b64177",
+    "frozen_plan": "ad48ddf761d3762f0b7963a3d57d880f4a38243fe39d61c56d7693af3c9d8743",
+    "comparison": "8bce26604463ddfdf3b35c04dcdc5e5a287055396a1499144358e5632d9d6404",
+    "robustness": "dec789fce800b96b8df2b85589fa8532535b6ab5d7f234b63f02dd7e91b3f4ba",
+    "sensitivity": "d5b7d0972423e4be987c1ae2583ff07ad206b8b9a4b9fa8ab57f5ba15aee06cf",
+    "specification": "5466a1a15df1e20b56c4ad7605aadbc3dc66ef05710c1315d3ea57f79745c3c2",
+    "schema": "6534fb2293fc87df3eb57ab2efd9276fdbc8e8130c5388d61c91f6dbe19e88b1",
+    "queries": "f10d913a74cf6943a71c8a8a07d493548ae89c88102b9dd24ec2cb3ffb917a74",
+    "training": "e09a1a598f7394af2ceab134648f1b7c696030ef4b414a5ff35084aa2584a866",
+    "heldout": "621afa31d711cb943d931aca551a6b4d763b2e56411772428b4b7c56f1ce648f"
+  },
+  "fixture_run_id": "a75a879c0a9a",
+  "initial_snapshot": "5151578196211302647",
+  "final_snapshot": "5312422572354473221",
+  "physical": [
+    {
+      "partition": "2026-01-01",
+      "before_files": 12,
+      "after_files": 5,
+      "before_bytes": 4754387,
+      "after_bytes": 4620843,
+      "records": 120000,
+      "narrow_before_bytes": 4754387,
+      "narrow_after_bytes": 954289,
+      "rewrite_seconds": 1.6317972090328112
+    },
+    {
+      "partition": "2026-01-02",
+      "before_files": 12,
+      "after_files": 8,
+      "before_bytes": 4591322,
+      "after_bytes": 4552668,
+      "records": 120000,
+      "narrow_before_bytes": 4591322,
+      "narrow_after_bytes": 1017221,
+      "rewrite_seconds": 0.38434708304703236
+    },
+    {
+      "partition": "2026-01-03",
+      "before_files": 12,
+      "after_files": 5,
+      "before_bytes": 4754055,
+      "after_bytes": 4620627,
+      "records": 120000,
+      "narrow_before_bytes": 4754055,
+      "narrow_after_bytes": 886992,
+      "rewrite_seconds": 0.28995795804075897
+    },
+    {
+      "partition": "2026-01-04",
+      "before_files": 12,
+      "after_files": 8,
+      "before_bytes": 4589420,
+      "after_bytes": 4556582,
+      "records": 120000,
+      "narrow_before_bytes": 4589420,
+      "narrow_after_bytes": 1018774,
+      "rewrite_seconds": 0.2596905829850584
+    },
+    {
+      "partition": "2026-01-05",
+      "before_files": 20,
+      "after_files": 17,
+      "before_bytes": 9463524,
+      "after_bytes": 9199365,
+      "records": 240000,
+      "narrow_before_bytes": 9463524,
+      "narrow_after_bytes": 995912,
+      "rewrite_seconds": 0.3906497920397669
+    },
+    {
+      "partition": "2026-01-06",
+      "before_files": 20,
+      "after_files": 16,
+      "before_bytes": 9170246,
+      "after_bytes": 9103979,
+      "records": 240000,
+      "narrow_before_bytes": 9170246,
+      "narrow_after_bytes": 2160034,
+      "rewrite_seconds": 0.34663600008934736
+    },
+    {
+      "partition": "2026-01-07",
+      "before_files": 24,
+      "after_files": 15,
+      "before_bytes": 9495655,
+      "after_bytes": 9222290,
+      "records": 240000,
+      "narrow_before_bytes": 9495655,
+      "narrow_after_bytes": 984437,
+      "rewrite_seconds": 0.37472729093860835
+    },
+    {
+      "partition": "2026-01-08",
+      "before_files": 24,
+      "after_files": 13,
+      "before_bytes": 9189971,
+      "after_bytes": 9118828,
+      "records": 240000,
+      "narrow_before_bytes": 9189971,
+      "narrow_after_bytes": 2009219,
+      "rewrite_seconds": 0.3690719170263037
+    }
+  ],
+  "totals": {
+    "rows": 1440000,
+    "before_files": 136,
+    "after_files": 87,
+    "before_bytes": 56008580,
+    "after_bytes": 54995182,
+    "native_sorts": 8,
+    "added_rows": 0,
+    "removed_rows": 0,
+    "procedure_seconds": 4.046877833199687
+  },
+  "budget_input_bytes": 15728640,
+  "stable": {
+    "no_maintenance": {
+      "selected": [],
+      "input_bytes": 0,
+      "before_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "after_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "before_workload_bytes": 1649348683,
+      "after_workload_bytes": 1649348683,
+      "avoided_candidate_bytes": 0,
+      "reduction_fraction": 0.0
+    },
+    "threshold": {
+      "selected": [
+        "2026-01-08",
+        "2026-01-01"
+      ],
+      "input_bytes": 13944358,
+      "before_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "after_query_bytes": {
+        "q01": 954289,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 2009219,
+        "q09": 44039123,
+        "q10": 55803893
+      },
+      "before_workload_bytes": 1649348683,
+      "after_workload_bytes": 1209237899,
+      "avoided_candidate_bytes": 440110784,
+      "reduction_fraction": 0.26683913992005776
+    },
+    "largest_first": {
+      "selected": [
+        "2026-01-07",
+        "2026-01-01"
+      ],
+      "input_bytes": 14250042,
+      "before_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "after_query_bytes": {
+        "q01": 954289,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 984437,
+        "q08": 9189971,
+        "q09": 43697264,
+        "q10": 55601671
+      },
+      "before_workload_bytes": 1649348683,
+      "after_workload_bytes": 1201136157,
+      "avoided_candidate_bytes": 448212526,
+      "reduction_fraction": 0.2717512255715064
+    },
+    "frequency_first": {
+      "selected": [
+        "2026-01-01",
+        "2026-01-06"
+      ],
+      "input_bytes": 13924633,
+      "before_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "after_query_bytes": {
+        "q01": 954289,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 2160034,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 44056212,
+        "q10": 55808769
+      },
+      "before_workload_bytes": 1649348683,
+      "after_workload_bytes": 1188767993,
+      "avoided_candidate_bytes": 460580690,
+      "reduction_fraction": 0.2792500426060606
+    },
+    "lakedoctor_uniform": {
+      "selected": [
+        "2026-01-01",
+        "2026-01-06"
+      ],
+      "input_bytes": 13924633,
+      "before_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "after_query_bytes": {
+        "q01": 954289,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 2160034,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 44056212,
+        "q10": 55808769
+      },
+      "before_workload_bytes": 1649348683,
+      "after_workload_bytes": 1188767993,
+      "avoided_candidate_bytes": 460580690,
+      "reduction_fraction": 0.2792500426060606
+    },
+    "hindsight_oracle": {
+      "selected": [
+        "2026-01-01",
+        "2026-01-06"
+      ],
+      "input_bytes": 13924633,
+      "before_query_bytes": {
+        "q01": 4754387,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 9170246,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 56008580,
+        "q10": 56008580
+      },
+      "after_query_bytes": {
+        "q01": 954289,
+        "q02": 4591322,
+        "q03": 4754055,
+        "q04": 4589420,
+        "q05": 9463524,
+        "q06": 2160034,
+        "q07": 9495655,
+        "q08": 9189971,
+        "q09": 44056212,
+        "q10": 55808769
+      },
+      "before_workload_bytes": 1649348683,
+      "after_workload_bytes": 1188767993,
+      "avoided_candidate_bytes": 460580690,
+      "reduction_fraction": 0.2792500426060606
+    }
+  },
+  "drift": {
+    "stable": {
+      "js_divergence_bits": 0.0,
+      "gate": "eligible_for_review",
+      "outcomes": {
+        "no_maintenance": {
+          "selected": [],
+          "input_bytes": 0,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1649348683,
+          "avoided_candidate_bytes": 0,
+          "reduction_fraction": 0.0,
+          "regret_candidate_bytes": 460580690,
+          "oracle_fraction": 0.0,
+          "decision": "skip"
+        },
+        "threshold": {
+          "selected": [
+            "2026-01-08",
+            "2026-01-01"
+          ],
+          "input_bytes": 13944358,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 44039123,
+            "q10": 55803893
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1209237899,
+          "avoided_candidate_bytes": 440110784,
+          "reduction_fraction": 0.26683913992005776,
+          "regret_candidate_bytes": 20469906,
+          "oracle_fraction": 0.9555563087110751,
+          "decision": "select"
+        },
+        "largest_first": {
+          "selected": [
+            "2026-01-07",
+            "2026-01-01"
+          ],
+          "input_bytes": 14250042,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 984437,
+            "q08": 9189971,
+            "q09": 43697264,
+            "q10": 55601671
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1201136157,
+          "avoided_candidate_bytes": 448212526,
+          "reduction_fraction": 0.2717512255715064,
+          "regret_candidate_bytes": 12368164,
+          "oracle_fraction": 0.9731465858892173,
+          "decision": "select"
+        },
+        "frequency_first": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_uniform": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "frequency_recent": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_pooled": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_recent": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_recency": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_gated": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "hindsight_oracle": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1649348683,
+          "after_workload_bytes": 1188767993,
+          "avoided_candidate_bytes": 460580690,
+          "reduction_fraction": 0.2792500426060606,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        }
+      }
+    },
+    "abrupt_drift": {
+      "js_divergence_bits": 0.0,
+      "gate": "eligible_for_review",
+      "outcomes": {
+        "no_maintenance": {
+          "selected": [],
+          "input_bytes": 0,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1986491853,
+          "avoided_candidate_bytes": 0,
+          "reduction_fraction": 0.0,
+          "regret_candidate_bytes": 716205405,
+          "oracle_fraction": 0.0,
+          "decision": "skip"
+        },
+        "threshold": {
+          "selected": [
+            "2026-01-08",
+            "2026-01-01"
+          ],
+          "input_bytes": 13944358,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 44039123,
+            "q10": 55803893
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1282690057,
+          "avoided_candidate_bytes": 703801796,
+          "reduction_fraction": 0.3542938245314817,
+          "regret_candidate_bytes": 12403609,
+          "oracle_fraction": 0.9826814920504544,
+          "decision": "select"
+        },
+        "largest_first": {
+          "selected": [
+            "2026-01-07",
+            "2026-01-01"
+          ],
+          "input_bytes": 14250042,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 984437,
+            "q08": 9189971,
+            "q09": 43697264,
+            "q10": 55601671
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1834686971,
+          "avoided_candidate_bytes": 151804882,
+          "reduction_fraction": 0.07641857769048702,
+          "regret_candidate_bytes": 564400523,
+          "oracle_fraction": 0.21195718566240085,
+          "decision": "select"
+        },
+        "frequency_first": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_uniform": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "frequency_recent": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_pooled": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_recent": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_recency": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_gated": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "hindsight_oracle": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        }
+      }
+    },
+    "observed_shift": {
+      "js_divergence_bits": 0.5733292599075533,
+      "gate": "abstain",
+      "outcomes": {
+        "no_maintenance": {
+          "selected": [],
+          "input_bytes": 0,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1986491853,
+          "avoided_candidate_bytes": 0,
+          "reduction_fraction": 0.0,
+          "regret_candidate_bytes": 716205405,
+          "oracle_fraction": 0.0,
+          "decision": "skip"
+        },
+        "threshold": {
+          "selected": [
+            "2026-01-08",
+            "2026-01-01"
+          ],
+          "input_bytes": 13944358,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 44039123,
+            "q10": 55803893
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1282690057,
+          "avoided_candidate_bytes": 703801796,
+          "reduction_fraction": 0.3542938245314817,
+          "regret_candidate_bytes": 12403609,
+          "oracle_fraction": 0.9826814920504544,
+          "decision": "select"
+        },
+        "largest_first": {
+          "selected": [
+            "2026-01-07",
+            "2026-01-01"
+          ],
+          "input_bytes": 14250042,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 984437,
+            "q08": 9189971,
+            "q09": 43697264,
+            "q10": 55601671
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1834686971,
+          "avoided_candidate_bytes": 151804882,
+          "reduction_fraction": 0.07641857769048702,
+          "regret_candidate_bytes": 564400523,
+          "oracle_fraction": 0.21195718566240085,
+          "decision": "select"
+        },
+        "frequency_first": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_uniform": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "frequency_recent": {
+          "selected": [
+            "2026-01-08",
+            "2026-01-03"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_pooled": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944358,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 44039123,
+            "q10": 55803893
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1282690057,
+          "avoided_candidate_bytes": 703801796,
+          "reduction_fraction": 0.3542938245314817,
+          "regret_candidate_bytes": 12403609,
+          "oracle_fraction": 0.9826814920504544,
+          "decision": "select"
+        },
+        "lakedoctor_recent": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_recency": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_gated": {
+          "selected": [],
+          "input_bytes": 0,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1986491853,
+          "avoided_candidate_bytes": 0,
+          "reduction_fraction": 0.0,
+          "regret_candidate_bytes": 716205405,
+          "oracle_fraction": 0.0,
+          "decision": "abstain"
+        },
+        "hindsight_oracle": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        }
+      }
+    },
+    "settled_shift": {
+      "js_divergence_bits": 0.0,
+      "gate": "eligible_for_review",
+      "outcomes": {
+        "no_maintenance": {
+          "selected": [],
+          "input_bytes": 0,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1986491853,
+          "avoided_candidate_bytes": 0,
+          "reduction_fraction": 0.0,
+          "regret_candidate_bytes": 716205405,
+          "oracle_fraction": 0.0,
+          "decision": "skip"
+        },
+        "threshold": {
+          "selected": [
+            "2026-01-08",
+            "2026-01-01"
+          ],
+          "input_bytes": 13944358,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 44039123,
+            "q10": 55803893
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1282690057,
+          "avoided_candidate_bytes": 703801796,
+          "reduction_fraction": 0.3542938245314817,
+          "regret_candidate_bytes": 12403609,
+          "oracle_fraction": 0.9826814920504544,
+          "decision": "select"
+        },
+        "largest_first": {
+          "selected": [
+            "2026-01-07",
+            "2026-01-01"
+          ],
+          "input_bytes": 14250042,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 984437,
+            "q08": 9189971,
+            "q09": 43697264,
+            "q10": 55601671
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1834686971,
+          "avoided_candidate_bytes": 151804882,
+          "reduction_fraction": 0.07641857769048702,
+          "regret_candidate_bytes": 564400523,
+          "oracle_fraction": 0.21195718566240085,
+          "decision": "select"
+        },
+        "frequency_first": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "lakedoctor_uniform": {
+          "selected": [
+            "2026-01-01",
+            "2026-01-06"
+          ],
+          "input_bytes": 13924633,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 954289,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 2160034,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 44056212,
+            "q10": 55808769
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1836339231,
+          "avoided_candidate_bytes": 150152622,
+          "reduction_fraction": 0.07558683000548908,
+          "regret_candidate_bytes": 566052783,
+          "oracle_fraction": 0.20965022178239495,
+          "decision": "select"
+        },
+        "frequency_recent": {
+          "selected": [
+            "2026-01-08",
+            "2026-01-03"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_pooled": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_recent": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_recency": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "lakedoctor_gated": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        },
+        "hindsight_oracle": {
+          "selected": [
+            "2026-01-03",
+            "2026-01-08"
+          ],
+          "input_bytes": 13944026,
+          "before_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 4754055,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 9189971,
+            "q09": 56008580,
+            "q10": 56008580
+          },
+          "after_query_bytes": {
+            "q01": 4754387,
+            "q02": 4591322,
+            "q03": 886992,
+            "q04": 4589420,
+            "q05": 9463524,
+            "q06": 9170246,
+            "q07": 9495655,
+            "q08": 2009219,
+            "q09": 43972158,
+            "q10": 55804009
+          },
+          "before_workload_bytes": 1986491853,
+          "after_workload_bytes": 1270286448,
+          "avoided_candidate_bytes": 716205405,
+          "reduction_fraction": 0.36053780130957325,
+          "regret_candidate_bytes": 0,
+          "oracle_fraction": 1.0,
+          "decision": "select"
+        }
+      }
+    }
+  },
+  "prediction": {
+    "all": {
+      "probes": 64,
+      "uniform_mae_bytes": 633259.96875,
+      "no_change_mae_bytes": 3426354.609375,
+      "uniform_normalized_mae": 0.09013554257011257,
+      "no_change_normalized_mae": 0.48124755620767595,
+      "uniform_signed_bias_bytes": -232150.5,
+      "underpredictions": 24,
+      "overpredictions": 32
+    },
+    "uniform": {
+      "probes": 32,
+      "uniform_mae_bytes": 211999.78125,
+      "no_change_mae_bytes": 3869253.21875,
+      "uniform_normalized_mae": 0.02870595554007501,
+      "no_change_normalized_mae": 0.5324095709091258,
+      "uniform_signed_bias_bytes": 192486.15625,
+      "underpredictions": 11,
+      "overpredictions": 17
+    },
+    "skewed": {
+      "probes": 32,
+      "uniform_mae_bytes": 1054520.15625,
+      "no_change_mae_bytes": 2983456.0,
+      "uniform_normalized_mae": 0.15156512960015012,
+      "no_change_normalized_mae": 0.4300855415062262,
+      "uniform_signed_bias_bytes": -656787.15625,
+      "underpredictions": 13,
+      "overpredictions": 15
+    }
+  },
+  "file_counts": [
+    {
+      "partition": "2026-01-01",
+      "predicted": 5,
+      "observed": 5
+    },
+    {
+      "partition": "2026-01-02",
+      "predicted": 5,
+      "observed": 8
+    },
+    {
+      "partition": "2026-01-03",
+      "predicted": 5,
+      "observed": 5
+    },
+    {
+      "partition": "2026-01-04",
+      "predicted": 5,
+      "observed": 8
+    },
+    {
+      "partition": "2026-01-05",
+      "predicted": 10,
+      "observed": 17
+    },
+    {
+      "partition": "2026-01-06",
+      "predicted": 9,
+      "observed": 16
+    },
+    {
+      "partition": "2026-01-07",
+      "predicted": 10,
+      "observed": 15
+    },
+    {
+      "partition": "2026-01-08",
+      "predicted": 9,
+      "observed": 13
+    }
+  ],
+  "sweep": {
+    "settings": 45,
+    "evaluations": 315,
+    "comparisons": {
+      "frequency_first": {
+        "wins": 20,
+        "ties": 24,
+        "losses": 1
+      },
+      "predicted_density_greedy": {
+        "wins": 5,
+        "ties": 33,
+        "losses": 7
+      },
+      "hindsight_oracle": {
+        "wins": 0,
+        "ties": 31,
+        "losses": 14
+      }
+    }
+  },
+  "limitations": [
+    "One synthetic physical fixture; 45 settings are dependent retrospective replays, not 45 independent trials.",
+    "Candidate full-file bytes are a pruning proxy, not measured I/O, latency, billed bytes or dollar savings.",
+    "Sequential native sorts measured all partitions; per-policy results are additive counterfactual replays under a compressed input-byte budget.",
+    "Uniform predictor is uncalibrated; exact predicted optimization can lose in observed outcomes. No prospective sample forecast on B03.",
+    "Drift gating detects observed change, not future shifts; abstention sacrifices possible savings.",
+    "Replay validates JSON evidence and algorithmic consistency, not independent live Spark execution or authenticity of source reports.",
+    "No cloud validation or independent physical replications in B01\u2013B06."
+  ]
+}
