@@ -1,0 +1,7 @@
+# Release candidate v0.1.0
+
+The CLI is a thin dispatcher to packaged adapters of the previous validated scripts; core algorithms are not replaced. Spark commands use a subprocess with argument vectors rather than shell interpolation. Original scripts remain available for compatibility, so changes to their command adapters must be synchronized or later consolidated. The sandbox uses the working directory as the root for fresh unique paths. No general execute command is exposed.
+
+The M08 archive includes frozen synthetic evidence for deterministic regression replay. Profiles use a tight numerical tolerance on recomputation to account for platform floating-point variation; downstream hashes are checked by exact replay using frozen profile inputs. DuckDB tests verify content and idempotent ingestion into a temporary database. The `--existing-db` replay option reads the original M02/M04 database without modifying it. Historical metadata SQL time travel is exercised against newly generated M07 snapshots in CI; this guards LD-001. The package includes pytz to prevent LD-002. Full dependency installation and Spark integration require network access and Java 17.
+
+The release is a candidate until local acceptance and both CI jobs pass. Cloud experiments, production execution authorization, atomic concurrency control and automatic recovery remain outside the release boundary. No license is assigned without owner approval.

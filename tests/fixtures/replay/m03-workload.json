@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "dialect": "spark",
+  "status_counts": {
+    "supported": 4,
+    "empty": 1,
+    "unfiltered": 1,
+    "unsupported": 6
+  },
+  "observations": [
+    {
+      "query_id": "q01",
+      "status": "supported",
+      "reason": null,
+      "table": "local.lakedoctor.transactions",
+      "constraints": {
+        "customer_id": {
+          "type": "integer",
+          "lower": 100,
+          "upper": 100
+        }
+      }
+    },
+    {
+      "query_id": "q02",
+      "status": "supported",
+      "reason": null,
+      "table": "local.lakedoctor.transactions",
+      "constraints": {
+        "customer_id": {
+          "type": "integer",
+          "lower": 100,
+          "upper": 200
+        }
+      }
+    },
+    {
+      "query_id": "q03",
+      "status": "supported",
+      "reason": null,
+      "table": "local.lakedoctor.transactions",
+      "constraints": {
+        "customer_id": {
+          "type": "integer",
+          "lower": 100,
+          "upper": 199
+        }
+      }
+    },
+    {
+      "query_id": "q04",
+      "status": "supported",
+      "reason": null,
+      "table": "local.lakedoctor.transactions",
+      "constraints": {
+        "customer_id": {
+          "type": "integer",
+          "lower": 100,
+          "upper": 200
+        },
+        "event_date": {
+          "type": "date",
+          "lower": "2026-01-01",
+          "upper": "2026-01-01"
+        }
+      }
+    },
+    {
+      "query_id": "q05",
+      "status": "empty",
+      "reason": null,
+      "table": "local.lakedoctor.transactions",
+      "constraints": {
+        "customer_id": {
+          "type": "integer",
+          "empty": true
+        }
+      }
+    },
+    {
+      "query_id": "q06",
+      "status": "unfiltered",
+      "reason": null,
+      "table": "local.lakedoctor.transactions",
+      "constraints": {}
+    },
+    {
+      "query_id": "q07",
+      "status": "unsupported",
+      "reason": "unsupported_predicate",
+      "table": null,
+      "constraints": {}
+    },
+    {
+      "query_id": "q08",
+      "status": "unsupported",
+      "reason": "unsupported_predicate",
+      "table": null,
+      "constraints": {}
+    },
+    {
+      "query_id": "q09",
+      "status": "unsupported",
+      "reason": "expected_simple_column",
+      "table": null,
+      "constraints": {}
+    },
+    {
+      "query_id": "q10",
+      "status": "unsupported",
+      "reason": "undeclared_predicate_column",
+      "table": null,
+      "constraints": {}
+    },
+    {
+      "query_id": "q11",
+      "status": "unsupported",
+      "reason": "expected_integer_literal",
+      "table": null,
+      "constraints": {}
+    },
+    {
+      "query_id": "q12",
+      "status": "unsupported",
+      "reason": "invalid_iso_date",
+      "table": null,
+      "constraints": {}
+    }
+  ],
+  "limitations": [
+    "Input records are submitted statements, not verified successful executions.",
+    "Declared schema must be verified externally. Exact case-sensitive identifier matching.",
+    "Literal values are retained and may be sensitive. Raw SQL is not persisted.",
+    "Range constraints are not physical scan or billing metrics."
+  ]
+}

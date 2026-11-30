@@ -1,0 +1,12 @@
+{"query_id": "q01", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id = 100"}
+{"query_id": "q02", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id BETWEEN 100 AND 200"}
+{"query_id": "q03", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE 100 <= customer_id AND customer_id < 200"}
+{"query_id": "q04", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE event_date = DATE '2026-01-01' AND customer_id BETWEEN 100 AND 200"}
+{"query_id": "q05", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id > 200 AND customer_id < 100"}
+{"query_id": "q06", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions"}
+{"query_id": "q07", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id = 1 OR customer_id = 2"}
+{"query_id": "q08", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id IN (1,2)"}
+{"query_id": "q09", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE ABS(customer_id) = 1"}
+{"query_id": "q10", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id = 1 AND unknown = 2"}
+{"query_id": "q11", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE customer_id = NULL"}
+{"query_id": "q12", "sql": "SELECT COUNT(*) FROM local.lakedoctor.transactions WHERE event_date = DATE '2026-02-30'"}

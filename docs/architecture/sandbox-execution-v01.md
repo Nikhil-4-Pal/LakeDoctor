@@ -1,0 +1,9 @@
+# M07: native rewrite sandbox
+
+The economic adviser produces non-executable scenario plans. The sandbox protocol deliberately uses a different plan kind. No arbitrary table, warehouse or external plan execution is exposed. A new UUID-named warehouse is created for every explicitly opted-in run. The M06 input is used only for a negative authorization test.
+
+Each single-action plan binds the run, table, snapshot, full active file-metadata digest, target partition and input volume. A fresh plan is required after each successful commit. Hashes detect changes against the in-memory expected digest; they are not digital signatures. The script owns the fixture and assumes no concurrent writers. It checks main again before submission but does not implement an atomic snapshot precondition on the Iceberg procedure.
+
+Native binpack and sort operate on different identity partitions, with partial progress disabled. Durable intent is written before the call, followed by validation evidence. An exception or mismatch stops subsequent actions; an intent without result requires manual inspection. No automatic rollback, snapshot expiration, orphan-file cleanup, or deletion is provided. Historical snapshots are retained for bidirectional EXCEPT ALL validation. Physical counts, exact schema, rewrite metrics and untouched file identities are checked. Full file candidate bytes are not measured scans. File-count or candidate-byte improvement is not an acceptance criterion for rewrite correctness.
+
+This is an isolated execution-validation harness, not a production executor. The actual positive financial scenario remains unauthorized. A future production implementation needs verified catalog identity, real workload evidence, bounded cost, explicit approval, concurrency-safe commit conditions, recovery/reconciliation, and calibrated cloud benchmarks.

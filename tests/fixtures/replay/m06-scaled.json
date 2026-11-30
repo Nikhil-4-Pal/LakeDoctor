@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "kind": "maintenance_plan",
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "7564296427297794573",
+  "estimate_sha256": "d340c3ecf27147503392a147bf582c53819bdb281ca990b7b7d0d569ac6a966d",
+  "inspection_sha256": "b37f24efb402049193cb12e8c08a3f52bd535a02583b8c90c71569dde7958338",
+  "layout_sha256": "d98ee86607959a65038198bb4705ea48be6dff1da3c7a22946e2f7f4d362eb74",
+  "profile_sha256": "fef5ff78d01c9eabb0a732c8571f88ce13a2daef26c9dc731ac5f7b2b02ea944",
+  "tariff_sha256": "6173bd407c1ff075fadbc8763baa6bff2b7a2549bf16e47f13a890a3d8ee9038",
+  "target_file_bytes": 65536,
+  "budget_micro_usd": 1250000,
+  "byte_scale": 1024,
+  "query_multiplier": 100,
+  "max_combinations": 100000,
+  "evidence_kind": "synthetic",
+  "execution_authorized": false,
+  "profile_gate": "eligible_for_review",
+  "gate_reasons": [],
+  "limitations": [
+    "Whole-query candidate-byte proxy, not measured cloud billing.",
+    "Byte scaling multiplies candidate and retained storage bytes, not physical files; query multiplier scales projected counts.",
+    "Maintenance compute/request assumptions held fixed under scaling; not a production cost model.",
+    "Exact only over supplied disjoint candidate actions under the declared budget and scenario.",
+    "No query GET charges, no automatic execution; synthetic workload evidence."
+  ],
+  "queries": [
+    {
+      "signature": {
+        "constraints": {
+          "customer_id": {
+            "lower": 100,
+            "type": "integer",
+            "upper": 100
+          }
+        },
+        "status": "supported",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 1400
+    },
+    {
+      "signature": {
+        "constraints": {
+          "customer_id": {
+            "lower": 100,
+            "type": "integer",
+            "upper": 200
+          },
+          "event_date": {
+            "lower": "2026-01-01",
+            "type": "date",
+            "upper": "2026-01-01"
+          }
+        },
+        "status": "supported",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 7200
+    },
+    {
+      "signature": {
+        "constraints": {},
+        "status": "unfiltered",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 800
+    }
+  ],
+  "status": "positive_scenario",
+  "reason": null,
+  "optimality_proven": true,
+  "combinations": 16,
+  "feasible_combinations": 11,
+  "before_candidate_bytes": [
+    1060075520,
+    265443328,
+    1060075520
+  ],
+  "before_billed_proxy_bytes": [
+    1060110336,
+    266338304,
+    1060110336
+  ],
+  "additive_baseline": {
+    "selected": [
+      {
+        "partition": "2026-01-01",
+        "action": "sort_uniform",
+        "cost_micro_usd": 491327
+      },
+      {
+        "partition": "2026-01-02",
+        "action": "sort_uniform",
+        "cost_micro_usd": 491324
+      }
+    ],
+    "cost_micro_usd": 982651,
+    "gross_micro_usd": 9053230,
+    "net_micro_usd": 8070579,
+    "after_candidate_bytes": [
+      662402048,
+      66361344,
+      1060075520
+    ],
+    "after_billed_proxy_bytes": [
+      662700032,
+      67108864,
+      1060110336
+    ],
+    "sum_individual_net_micro_usd": 8063903
+  },
+  "individual_candidates": [
+    {
+      "partition": "2026-01-01",
+      "action": "sort_uniform",
+      "cost_micro_usd": 491327,
+      "net_micro_usd": 7293516
+    },
+    {
+      "partition": "2026-01-02",
+      "action": "sort_uniform",
+      "cost_micro_usd": 491324,
+      "net_micro_usd": 770387
+    },
+    {
+      "partition": "2026-01-03",
+      "action": "sort_uniform",
+      "cost_micro_usd": 491324,
+      "net_micro_usd": 770387
+    },
+    {
+      "partition": "2026-01-04",
+      "action": "sort_uniform",
+      "cost_micro_usd": 491325,
+      "net_micro_usd": 770386
+    }
+  ],
+  "selected": [
+    {
+      "partition": "2026-01-01",
+      "action": "sort_uniform",
+      "cost_micro_usd": 491327
+    },
+    {
+      "partition": "2026-01-02",
+      "action": "sort_uniform",
+      "cost_micro_usd": 491324
+    }
+  ],
+  "cost_micro_usd": 982651,
+  "gross_micro_usd": 9053230,
+  "net_micro_usd": 8070579,
+  "after_candidate_bytes": [
+    662402048,
+    66361344,
+    1060075520
+  ],
+  "after_billed_proxy_bytes": [
+    662700032,
+    67108864,
+    1060110336
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "1063341355660408928",
+  "mode": "read_only_metadata",
+  "thresholds": {
+    "target_file_bytes": 8388608,
+    "small_file_bytes": 1048576
+  },
+  "totals": {
+    "data_files": 4,
+    "data_bytes": 934164,
+    "physical_data_records": 120000,
+    "small_files": 4,
+    "small_file_bytes": 934164,
+    "delete_files": 0,
+    "delete_bytes": 0,
+    "delete_records": 0,
+    "unknown_content_files": 0,
+    "mean_data_file_bytes": 233541.0,
+    "small_file_fraction": 1.0,
+    "scope_count": 4,
+    "fragmented_scope_count": 0
+  },
+  "scopes": [
+    {
+      "spec_id": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "data_files": 1,
+      "data_bytes": 230656,
+      "physical_data_records": 30000,
+      "small_files": 1,
+      "small_file_bytes": 230656,
+      "min_data_file_bytes": 230656,
+      "max_data_file_bytes": 230656,
+      "delete_files": 0,
+      "delete_bytes": 0,
+      "delete_records": 0,
+      "unknown_content_files": 0,
+      "mean_data_file_bytes": 230656.0,
+      "small_file_fraction": 1.0,
+      "idealized_file_count": 1,
+      "fragmentation_signal": false,
+      "unsupported_content": false
+    },
+    {
+      "spec_id": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "data_files": 1,
+      "data_bytes": 232484,
+      "physical_data_records": 30000,
+      "small_files": 1,
+      "small_file_bytes": 232484,
+      "min_data_file_bytes": 232484,
+      "max_data_file_bytes": 232484,
+      "delete_files": 0,
+      "delete_bytes": 0,
+      "delete_records": 0,
+      "unknown_content_files": 0,
+      "mean_data_file_bytes": 232484.0,
+      "small_file_fraction": 1.0,
+      "idealized_file_count": 1,
+      "fragmentation_signal": false,
+      "unsupported_content": false
+    },
+    {
+      "spec_id": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "data_files": 1,
+      "data_bytes": 238537,
+      "physical_data_records": 30000,
+      "small_files": 1,
+      "small_file_bytes": 238537,
+      "min_data_file_bytes": 238537,
+      "max_data_file_bytes": 238537,
+      "delete_files": 0,
+      "delete_bytes": 0,
+      "delete_records": 0,
+      "unknown_content_files": 0,
+      "mean_data_file_bytes": 238537.0,
+      "small_file_fraction": 1.0,
+      "idealized_file_count": 1,
+      "fragmentation_signal": false,
+      "unsupported_content": false
+    },
+    {
+      "spec_id": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "data_files": 1,
+      "data_bytes": 232487,
+      "physical_data_records": 30000,
+      "small_files": 1,
+      "small_file_bytes": 232487,
+      "min_data_file_bytes": 232487,
+      "max_data_file_bytes": 232487,
+      "delete_files": 0,
+      "delete_bytes": 0,
+      "delete_records": 0,
+      "unknown_content_files": 0,
+      "mean_data_file_bytes": 232487.0,
+      "small_file_fraction": 1.0,
+      "idealized_file_count": 1,
+      "fragmentation_signal": false,
+      "unsupported_content": false
+    }
+  ],
+  "limitations": [
+    "Physical file record counts are not logical row counts when deletes apply.",
+    "Partition fields and spec IDs are metadata representations; evolved specs are not merged.",
+    "Fragmentation is a diagnostic signal, not a rewrite or savings recommendation.",
+    "Only committed snapshots and local Hadoop catalog supported. Partition values may be sensitive."
+  ]
+}

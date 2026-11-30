@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "kind": "file_layout",
+  "evidence_kind": "snapshot_metadata",
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "7564296427297794573",
+  "inspection_sha256": "b37f24efb402049193cb12e8c08a3f52bd535a02583b8c90c71569dde7958338",
+  "partition_model": "declared_identity_event_date_spec0",
+  "sort_key": "customer_id",
+  "files": [
+    {
+      "file_id": "0208137cd6ec1e797de80426bfec9190e26425e0e289a57cd9895e81a42aeb09",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21342,
+      "records": 2500,
+      "lo": 3,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "02a0969e7d93ef718125125ead2d23d6980dfef2df5ab0e93f58dbfacfdcff8d",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21605,
+      "records": 2500,
+      "lo": 2,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "069a4cb6d703f1c00137b83520e3c9cfe12a9966bdb853a57984accf284fba39",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21595,
+      "records": 2500,
+      "lo": 11,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "0d26c691aa74d2770cdccbf6aba8c3e5eed4b727243b8b5093a6af92b63fa3b9",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21599,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "11d96f59e8b62acd55e1167f5109c252ab91b43387433aaa18919d707b7aa34a",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21746,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "140dbbc256c88349c6f63637a551a63030cd432812831744e17f3fb2e34460fa",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21773,
+      "records": 2500,
+      "lo": 2,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "188b9eebfcaf2d49c170fe4db7e6a9902f4e29f8577cca92403c701d6f9db3cf",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21558,
+      "records": 2500,
+      "lo": 12,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "1cd8f15a11b24e060086a458dd2ad592be142cd4e1497da133a6aef8ea84117b",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21669,
+      "records": 2500,
+      "lo": 5,
+      "hi": 9998,
+      "null_count": 0
+    },
+    {
+      "file_id": "1cf709cb66ce8aeea011bbe973725f055dd75e7ccd4cc35dee0659e8d2f7c820",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21683,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9997,
+      "null_count": 0
+    },
+    {
+      "file_id": "1e3618330708a598aaec13c0e2487e429ad416907302043b2550cf4ef976485a",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21637,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9995,
+      "null_count": 0
+    },
+    {
+      "file_id": "1f6930c4076742d83b052bc514707a045d6fae233800a80bcccb67a5540cbaf7",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21500,
+      "records": 2500,
+      "lo": 10,
+      "hi": 9996,
+      "null_count": 0
+    },
+    {
+      "file_id": "24a963dca2f29d8f072c6c7bd193e41135f385d635149f8aa097e1150a0dc15f",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21815,
+      "records": 2500,
+      "lo": 9,
+      "hi": 9995,
+      "null_count": 0
+    },
+    {
+      "file_id": "27a42d96ad4c93a59215b44b53f7f45bfc20543f68c45c0eb202a0e759d8c171",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21207,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9991,
+      "null_count": 0
+    },
+    {
+      "file_id": "2f38a25001578191a19f3eefa86e7310dcf4e3590d2ee77c6f6571bcb2cb0bfe",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21948,
+      "records": 2500,
+      "lo": 7,
+      "hi": 9991,
+      "null_count": 0
+    },
+    {
+      "file_id": "2f676cf3c42109ffe114048f3cf2af780fafb459e2d5648331df3de230fe957b",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21574,
+      "records": 2500,
+      "lo": 4,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "390deea4590c5d57ff16e06882ba379a7e3928157bc992cfd18b6daeecd6de08",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21691,
+      "records": 2500,
+      "lo": 7,
+      "hi": 9993,
+      "null_count": 0
+    },
+    {
+      "file_id": "3975260d3a02ac807f1561724f6a967d4ee823103ca01c55dbf4048b1fb87043",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21630,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9997,
+      "null_count": 0
+    },
+    {
+      "file_id": "3aaa63ea59a8c443d98e1f39cc9c79b368a373ec4d9ab3e8803a7d39f11cf501",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21489,
+      "records": 2500,
+      "lo": 4,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "552e91c5c93988bed781466bff10300859b61503e502003e8c7779641cca825f",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21521,
+      "records": 2500,
+      "lo": 6,
+      "hi": 9997,
+      "null_count": 0
+    },
+    {
+      "file_id": "5b3bb9a80741517cf1a80098276809ff51928c90b38e5434e3c4c96091ad783b",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21551,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9993,
+      "null_count": 0
+    },
+    {
+      "file_id": "5e672dfc2fa3e674439474c20300da6018f868f8787bc5605cf89727224229f9",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21774,
+      "records": 2500,
+      "lo": 6,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "64fbd46da891348331f04685e8cf75a1c3121bde346b5d13852ccf7e7d5298af",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21473,
+      "records": 2500,
+      "lo": 5,
+      "hi": 9998,
+      "null_count": 0
+    },
+    {
+      "file_id": "66ebd306ebf9eb5345ec911bf120c1fecacc4b6cbda8711553b98eef5707d3da",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21563,
+      "records": 2500,
+      "lo": 11,
+      "hi": 9998,
+      "null_count": 0
+    },
+    {
+      "file_id": "7519a7c8d6dc000c7e63b6270a9ae0deca576ccb4d427011a679890a5c06043e",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21571,
+      "records": 2500,
+      "lo": 8,
+      "hi": 9994,
+      "null_count": 0
+    },
+    {
+      "file_id": "82db7ac5f75c3a7a7d63263a34030f6b6092d73d43989eea327dbfe35d574a28",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21626,
+      "records": 2500,
+      "lo": 3,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "8fbfa6b47726432e182f22f4e5f639fd821517507fe633590341a1dc8ead65d6",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21591,
+      "records": 2500,
+      "lo": 3,
+      "hi": 9996,
+      "null_count": 0
+    },
+    {
+      "file_id": "a08ecaee00fdf5a9bae872e7452f47b7c3e8b518efd52d0960d47b76cdee0d5a",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21634,
+      "records": 2500,
+      "lo": 2,
+      "hi": 9994,
+      "null_count": 0
+    },
+    {
+      "file_id": "a679cd908688d63eccf3894f2c035b605a877c53378b33723ecc36b5e0ee4bab",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21549,
+      "records": 2500,
+      "lo": 5,
+      "hi": 9997,
+      "null_count": 0
+    },
+    {
+      "file_id": "a88c2c2c6573c24518c286d6808b88a08088def47d02276f12939d61ac7599c5",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21476,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "a8908016bb954c0f236208848caf9c9a4c65dbe710c14a70b194349f1585db16",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21291,
+      "records": 2500,
+      "lo": 2,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "acc3fa2290c59cfd492ab0896443db4abdc55367a4efaf37317afa0981b916ec",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21223,
+      "records": 2500,
+      "lo": 7,
+      "hi": 9995,
+      "null_count": 0
+    },
+    {
+      "file_id": "bc99be4b85daf6adb34cb602c9d5f8af30e747cbccec5408b94aee360b8212bc",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21697,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9998,
+      "null_count": 0
+    },
+    {
+      "file_id": "c3bda84672a527d08e179dde1370bd9c8e3cf7608e7fafd17396701b684f6b20",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21649,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9997,
+      "null_count": 0
+    },
+    {
+      "file_id": "c97adc7bd436d20bf246cd91725e7ec012b6e9fc32b0663133090bff37d81676",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21430,
+      "records": 2500,
+      "lo": 2,
+      "hi": 9982,
+      "null_count": 0
+    },
+    {
+      "file_id": "cc8bcacd20a83f6b37ffd7e957dd8d28ea573962c3906c9a4d090d77213d490f",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21717,
+      "records": 2500,
+      "lo": 2,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "cdd51d0b0335ad84414944eb105c2c905663c75c310c89efbb2ee9e5e4ce5858",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21232,
+      "records": 2500,
+      "lo": 1,
+      "hi": 9991,
+      "null_count": 0
+    },
+    {
+      "file_id": "ce058ab9df2be68cc928ab7e35f9a9e61059b63f287b90ac67b16e68438cb1b7",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21685,
+      "records": 2500,
+      "lo": 11,
+      "hi": 9999,
+      "null_count": 0
+    },
+    {
+      "file_id": "d0a0baaf065c8181ef710e80deaa67cbf1141531abe603d713b167dd063ea9cb",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21587,
+      "records": 2500,
+      "lo": 1,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "d47afa79b70a40f76cde7b875255b99a0ade761fbb52fdd963c04a09552e3799",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21155,
+      "records": 2500,
+      "lo": 3,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "dcf0b14073fa480b0fcf4327f27c18e387dd54828c5add5442f7cc6c3d8d9575",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21410,
+      "records": 2500,
+      "lo": 5,
+      "hi": 9998,
+      "null_count": 0
+    },
+    {
+      "file_id": "e0f1e00080757fcbc015fe1ad1454799baf8edf69ff61026020213ba5e83edd6",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21228,
+      "records": 2500,
+      "lo": 4,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "e685715db78b6979b03d810a2c4d75cc62e66089f8439155f26dec4d6629b782",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21709,
+      "records": 2500,
+      "lo": 5,
+      "hi": 9993,
+      "null_count": 0
+    },
+    {
+      "file_id": "eb124e0832dd4c0a9841eab5084a8d7e24b62205e9a7e1e1b48a299f0347bf36",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 22464,
+      "records": 2500,
+      "lo": 7,
+      "hi": 9996,
+      "null_count": 0
+    },
+    {
+      "file_id": "ec78f2216d90fa03305aec51c81ee9884bf372145dd897d82247356e40dde1fa",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-01"
+      },
+      "size_bytes": 21583,
+      "records": 2500,
+      "lo": 6,
+      "hi": 9992,
+      "null_count": 0
+    },
+    {
+      "file_id": "f076bb4b79840fa1f33bf0a431c047ee18540c2fd06112edc12ec68374e25f01",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21289,
+      "records": 2500,
+      "lo": 8,
+      "hi": 9997,
+      "null_count": 0
+    },
+    {
+      "file_id": "f84b5bad64adaa6c80f89a493665ff097d052db584382995d50afbeef7473d61",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-04"
+      },
+      "size_bytes": 21365,
+      "records": 2500,
+      "lo": 2,
+      "hi": 10000,
+      "null_count": 0
+    },
+    {
+      "file_id": "ff050f3256d475d7af858a78433804f8dbf1681f89aba2b15f383b31384058eb",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-02"
+      },
+      "size_bytes": 21581,
+      "records": 2500,
+      "lo": 2,
+      "hi": 9990,
+      "null_count": 0
+    },
+    {
+      "file_id": "fff0a79f1661c4692af3514a075bf0a1414c42b235ad6f90659140793f46f082",
+      "spec_id": 0,
+      "content": 0,
+      "partition": {
+        "event_date": "2026-01-03"
+      },
+      "size_bytes": 21545,
+      "records": 2500,
+      "lo": 2,
+      "hi": 9992,
+      "null_count": 0
+    }
+  ]
+}

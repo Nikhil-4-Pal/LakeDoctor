@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "kind": "maintenance_plan",
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "7564296427297794573",
+  "estimate_sha256": "0ebeffd71f32e36355d33b0f1e2656f0d26d11d8babaa94ba9962b09c6266351",
+  "inspection_sha256": "b37f24efb402049193cb12e8c08a3f52bd535a02583b8c90c71569dde7958338",
+  "layout_sha256": "d98ee86607959a65038198bb4705ea48be6dff1da3c7a22946e2f7f4d362eb74",
+  "profile_sha256": "3054890b196473de3a859de832cb15e81c8362bdb4f4fe9de0d4b516ad2a3f05",
+  "tariff_sha256": "6173bd407c1ff075fadbc8763baa6bff2b7a2549bf16e47f13a890a3d8ee9038",
+  "target_file_bytes": 8388608,
+  "budget_micro_usd": 1250000,
+  "byte_scale": 1,
+  "query_multiplier": 1,
+  "max_combinations": 100000,
+  "evidence_kind": "synthetic",
+  "execution_authorized": false,
+  "profile_gate": "abstain",
+  "gate_reasons": [
+    "recent_insufficient_usable_events",
+    "recent_low_coverage"
+  ],
+  "limitations": [
+    "Whole-query candidate-byte proxy, not measured cloud billing.",
+    "Byte scaling multiplies candidate and retained storage bytes, not physical files; query multiplier scales projected counts.",
+    "Maintenance compute/request assumptions held fixed under scaling; not a production cost model.",
+    "Exact only over supplied disjoint candidate actions under the declared budget and scenario.",
+    "No query GET charges, no automatic execution; synthetic workload evidence."
+  ],
+  "status": "abstain",
+  "reason": "workload_gate",
+  "selected": [],
+  "optimality_proven": false
+}

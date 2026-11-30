@@ -1,0 +1,5 @@
+# Diagnostics v0.1 (first increment)
+
+Read-only local Hadoop-catalog Iceberg snapshot inspection. The Spark adapter reads `.refs` to resolve main when no snapshot is given, then reads `.files` at the resolved snapshot ID. Aggregation runs in Spark; only bounded group summaries reach the Python driver. Group by partition spec ID and partition values, distinguish data and delete files, and report physical record counts, not live logical row counts. Thresholds are configurable and diagnostic only. No maintenance actions, data row reads, or AWS calls are initiated.
+
+Limitations: committed snapshots only; metadata group cap is not a bound on metadata scanning or shuffle cost; no arbitrary catalog, quoted identifiers, delete-aware logical counts, workload attribution, or production cost estimate. Partition values may be sensitive. Reports are local; review before publication. Historical snapshots must still be retained. A snapshot ID is serialized as a string to preserve 64-bit precision. An inspection is historical evidence, not permission to execute a rewrite.

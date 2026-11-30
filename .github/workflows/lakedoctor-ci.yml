@@ -1,0 +1,49 @@
+name: LakeDoctor CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install . && python -m pip check
+      - run: python -m unittest discover -s tests/unit -v
+      - run: python scripts/m08_replay.py
+  spark-integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      SPARK_LOCAL_IP: '127.0.0.1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install '.[spark]' && python -m pip check
+      - run: lakedoctor validate-sandbox --advisory-plan tests/fixtures/replay/m06-scaled.json --execute-sandbox
+      - name: Verify execution and historical snapshot reads
+        shell: bash
+        run: |
+          mapfile -t reports < <(find artifacts/m07 -name m07-execution.json -type f)
+          test "${#reports[@]}" -eq 1
+          python scripts/m08_verify_execution.py "${reports[0]}" --inspect
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sandbox-audit
+          path: artifacts/m07/
+          if-no-files-found: warn

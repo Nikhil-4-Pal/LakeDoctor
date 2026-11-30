@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "kind": "workload_profile",
+  "table": "local.lakedoctor.transactions",
+  "evidence_kind": "synthetic",
+  "as_of": "2026-12-01T00:00:00+00:00",
+  "config": {
+    "window_days": 7,
+    "half_life_days": 3,
+    "min_usable": 10,
+    "min_coverage": 0.8,
+    "drift_threshold": 0.2
+  },
+  "input_report_sha256": "eb5fb2734009074628d82bc08ec03afa00b8f5174a86d4fa6ef9207fbb936f21",
+  "schedule_sha256": "30b30c3eeb409359495416c7c1dce8f71640712ce806656a5eeb19e50a9f6d0d",
+  "events_before_windows": 0,
+  "baseline": {
+    "start_inclusive": "2026-11-17T00:00:00+00:00",
+    "end_exclusive": "2026-11-24T00:00:00+00:00",
+    "event_count": 24,
+    "status_counts": {
+      "supported": 20,
+      "unfiltered": 2,
+      "unsupported_unattributed": 2
+    },
+    "usable_count": 22,
+    "coverage": 0.9166666666666666,
+    "signatures": [
+      {
+        "signature": {
+          "constraints": {
+            "customer_id": {
+              "lower": 100,
+              "type": "integer",
+              "upper": 100
+            }
+          },
+          "status": "supported",
+          "table": "local.lakedoctor.transactions"
+        },
+        "count": 4,
+        "decayed_count": 1.1714794286129808
+      },
+      {
+        "signature": {
+          "constraints": {
+            "customer_id": {
+              "lower": 100,
+              "type": "integer",
+              "upper": 200
+            },
+            "event_date": {
+              "lower": "2026-01-01",
+              "type": "date",
+              "upper": "2026-01-01"
+            }
+          },
+          "status": "supported",
+          "table": "local.lakedoctor.transactions"
+        },
+        "count": 16,
+        "decayed_count": 6.218395551029276
+      },
+      {
+        "signature": {
+          "constraints": {},
+          "status": "unfiltered",
+          "table": "local.lakedoctor.transactions"
+        },
+        "count": 2,
+        "decayed_count": 0.7187164417069296
+      }
+    ]
+  },
+  "recent": {
+    "start_inclusive": "2026-11-24T00:00:00+00:00",
+    "end_exclusive": "2026-12-01T00:00:00+00:00",
+    "event_count": 24,
+    "status_counts": {
+      "supported": 4,
+      "unsupported_unattributed": 20
+    },
+    "usable_count": 4,
+    "coverage": 0.16666666666666666,
+    "signatures": [
+      {
+        "signature": {
+          "constraints": {
+            "customer_id": {
+              "lower": 100,
+              "type": "integer",
+              "upper": 100
+            }
+          },
+          "status": "supported",
+          "table": "local.lakedoctor.transactions"
+        },
+        "count": 2,
+        "decayed_count": 0.4527629869060511
+      },
+      {
+        "signature": {
+          "constraints": {
+            "customer_id": {
+              "lower": 100,
+              "type": "integer",
+              "upper": 200
+            },
+            "event_date": {
+              "lower": "2026-01-01",
+              "type": "date",
+              "upper": "2026-01-01"
+            }
+          },
+          "status": "supported",
+          "table": "local.lakedoctor.transactions"
+        },
+        "count": 2,
+        "decayed_count": 0.7187164417069296
+      }
+    ]
+  },
+  "js_divergence_bits": 0.11641304812452517,
+  "profile_gate": "abstain",
+  "gate_reasons": [
+    "recent_insufficient_usable_events",
+    "recent_low_coverage"
+  ],
+  "execution_evidence": false,
+  "limitations": [
+    "Exact literal constraint signatures; not normalized query templates or partition attribution.",
+    "Coverage conservatively counts all unattributed unsupported statements against target-table evidence.",
+    "Empty predicates count toward coverage but not usable scan-demand signatures.",
+    "Drift uses raw counts; decayed counts are relative to each window end. No production forecast or execution authorization.",
+    "Thresholds are illustrative, not calibrated statistical tests; submitted/synthetic events are not verified executions."
+  ]
+}

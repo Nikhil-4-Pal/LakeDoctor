@@ -1,0 +1,9 @@
+# M06: Whole-query recommendation
+
+Reproduce M05 from inspection, layout, profile and tariff before accepting its candidate list. The report is bound to the exact input digests and snapshot ID, not to the live current snapshot. It never authorizes execution.
+
+For a query q, disjoint selected scopes contribute signed deltas to baseline candidate bytes. Sum the deltas before applying scan rounding and the minimum charge. Gross savings are computed using projected query counts and signed billed-byte changes. Round total gross savings down to micro-USD; round each action's assumed maintenance plus incremental storage cost up. Maximize this integer net under the budget, at most one action per scope, with skip always available. Ties prefer lower cost then lexical action identities.
+
+The bounded enumeration considers every combination including nonpositive individual candidates; billing rounding can make these jointly beneficial. The EXP-007 additive DP is retained only as a comparison and its selected plan is evaluated with the same whole-query model. Above the combination limit, abstain, never label a heuristic optimal. Negative candidate bytes are rejected. The adapter generates deltas from validated disjoint layout groups; the generic solver assumes that disjointness.
+
+M05 currently generates only one action type per scope for a given target; competing alternatives are supported by the solver and tested synthetically. Scaling multiplies candidate and retained-storage bytes and projected query counts only, not physical file sizes or counts; maintenance runtime and requests remain fixed. Zero query GET assumptions are required. Synthetic evidence and illustrative tariffs never justify a production rewrite. No DuckDB writes or live Spark reads in this increment. A future persistence milestone must retain plans and verify live snapshot identity before any execution.

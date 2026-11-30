@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "kind": "advisory_estimate",
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "7564296427297794573",
+  "inspection_sha256": "b37f24efb402049193cb12e8c08a3f52bd535a02583b8c90c71569dde7958338",
+  "layout_sha256": "d98ee86607959a65038198bb4705ea48be6dff1da3c7a22946e2f7f4d362eb74",
+  "profile_sha256": "3054890b196473de3a859de832cb15e81c8362bdb4f4fe9de0d4b516ad2a3f05",
+  "tariff_sha256": "6173bd407c1ff075fadbc8763baa6bff2b7a2549bf16e47f13a890a3d8ee9038",
+  "evidence_kind": "synthetic",
+  "layout_evidence_kind": "snapshot_metadata",
+  "execution_authorized": false,
+  "target_file_bytes": 8388608,
+  "horizon_days": 30,
+  "scale": 1,
+  "scan_proxy_fraction": "1",
+  "profile_gate": "abstain",
+  "gate_reasons": [
+    "recent_insufficient_usable_events",
+    "recent_low_coverage"
+  ],
+  "queries": [],
+  "candidates": [],
+  "scope_notes": [],
+  "limitations": [
+    "Synthetic projected successful-query scenario; no production forecast. Candidate bytes are not physical or billed I/O.",
+    "Assumes declared identity event_date spec 0; no spec evolution, deletes or null sort keys for sort.",
+    "One action at a time; marginal savings are not additive across scopes. Recompute whole-query billing for any combined plan.",
+    "Uniform sort and single-output binpack preserve total compressed bytes. No latency monetization or sampling.",
+    "Illustrative tariffs, assumed maintenance runtime and requests; no real cloud spend."
+  ],
+  "status": "abstain"
+}

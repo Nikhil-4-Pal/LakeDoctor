@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "kind": "maintenance_plan",
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "7564296427297794573",
+  "estimate_sha256": "104f26e4ca1b4c837d9a0106feabb42a83078e813e0200b9f401551e1e0619e4",
+  "inspection_sha256": "b37f24efb402049193cb12e8c08a3f52bd535a02583b8c90c71569dde7958338",
+  "layout_sha256": "d98ee86607959a65038198bb4705ea48be6dff1da3c7a22946e2f7f4d362eb74",
+  "profile_sha256": "fef5ff78d01c9eabb0a732c8571f88ce13a2daef26c9dc731ac5f7b2b02ea944",
+  "tariff_sha256": "6173bd407c1ff075fadbc8763baa6bff2b7a2549bf16e47f13a890a3d8ee9038",
+  "target_file_bytes": 8388608,
+  "budget_micro_usd": 1250000,
+  "byte_scale": 1,
+  "query_multiplier": 1,
+  "max_combinations": 100000,
+  "evidence_kind": "synthetic",
+  "execution_authorized": false,
+  "profile_gate": "eligible_for_review",
+  "gate_reasons": [],
+  "limitations": [
+    "Whole-query candidate-byte proxy, not measured cloud billing.",
+    "Byte scaling multiplies candidate and retained storage bytes, not physical files; query multiplier scales projected counts.",
+    "Maintenance compute/request assumptions held fixed under scaling; not a production cost model.",
+    "Exact only over supplied disjoint candidate actions under the declared budget and scenario.",
+    "No query GET charges, no automatic execution; synthetic workload evidence."
+  ],
+  "queries": [
+    {
+      "signature": {
+        "constraints": {
+          "customer_id": {
+            "lower": 100,
+            "type": "integer",
+            "upper": 100
+          }
+        },
+        "status": "supported",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 14
+    },
+    {
+      "signature": {
+        "constraints": {
+          "customer_id": {
+            "lower": 100,
+            "type": "integer",
+            "upper": 200
+          },
+          "event_date": {
+            "lower": "2026-01-01",
+            "type": "date",
+            "upper": "2026-01-01"
+          }
+        },
+        "status": "supported",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 72
+    },
+    {
+      "signature": {
+        "constraints": {},
+        "status": "unfiltered",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 8
+    }
+  ],
+  "status": "skip",
+  "reason": "no_positive_feasible_plan",
+  "optimality_proven": true,
+  "combinations": 16,
+  "feasible_combinations": 11,
+  "before_candidate_bytes": [
+    1035230,
+    259222,
+    1035230
+  ],
+  "before_billed_proxy_bytes": [
+    10485760,
+    10485760,
+    10485760
+  ],
+  "additive_baseline": {
+    "selected": [],
+    "cost_micro_usd": 0,
+    "gross_micro_usd": 0,
+    "net_micro_usd": 0,
+    "after_candidate_bytes": [
+      1035230,
+      259222,
+      1035230
+    ],
+    "after_billed_proxy_bytes": [
+      10485760,
+      10485760,
+      10485760
+    ],
+    "sum_individual_net_micro_usd": 0
+  },
+  "individual_candidates": [
+    {
+      "partition": "2026-01-01",
+      "action": "binpack",
+      "cost_micro_usd": 490002,
+      "net_micro_usd": -490002
+    },
+    {
+      "partition": "2026-01-02",
+      "action": "binpack",
+      "cost_micro_usd": 490002,
+      "net_micro_usd": -490002
+    },
+    {
+      "partition": "2026-01-03",
+      "action": "binpack",
+      "cost_micro_usd": 490002,
+      "net_micro_usd": -490002
+    },
+    {
+      "partition": "2026-01-04",
+      "action": "binpack",
+      "cost_micro_usd": 490002,
+      "net_micro_usd": -490002
+    }
+  ],
+  "selected": [],
+  "cost_micro_usd": 0,
+  "gross_micro_usd": 0,
+  "net_micro_usd": 0,
+  "after_candidate_bytes": [
+    1035230,
+    259222,
+    1035230
+  ],
+  "after_billed_proxy_bytes": [
+    10485760,
+    10485760,
+    10485760
+  ]
+}

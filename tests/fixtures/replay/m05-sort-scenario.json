@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "kind": "advisory_estimate",
+  "table": "local.lakedoctor.transactions",
+  "snapshot_id": "7564296427297794573",
+  "inspection_sha256": "b37f24efb402049193cb12e8c08a3f52bd535a02583b8c90c71569dde7958338",
+  "layout_sha256": "d98ee86607959a65038198bb4705ea48be6dff1da3c7a22946e2f7f4d362eb74",
+  "profile_sha256": "fef5ff78d01c9eabb0a732c8571f88ce13a2daef26c9dc731ac5f7b2b02ea944",
+  "tariff_sha256": "6173bd407c1ff075fadbc8763baa6bff2b7a2549bf16e47f13a890a3d8ee9038",
+  "evidence_kind": "synthetic",
+  "layout_evidence_kind": "snapshot_metadata",
+  "execution_authorized": false,
+  "target_file_bytes": 65536,
+  "horizon_days": 30,
+  "scale": 1,
+  "scan_proxy_fraction": "1",
+  "profile_gate": "eligible_for_review",
+  "gate_reasons": [],
+  "queries": [
+    {
+      "signature": {
+        "constraints": {
+          "customer_id": {
+            "lower": 100,
+            "type": "integer",
+            "upper": 100
+          }
+        },
+        "status": "supported",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 14
+    },
+    {
+      "signature": {
+        "constraints": {
+          "customer_id": {
+            "lower": 100,
+            "type": "integer",
+            "upper": 200
+          },
+          "event_date": {
+            "lower": "2026-01-01",
+            "type": "date",
+            "upper": "2026-01-01"
+          }
+        },
+        "status": "supported",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 72
+    },
+    {
+      "signature": {
+        "constraints": {},
+        "status": "unfiltered",
+        "table": "local.lakedoctor.transactions"
+      },
+      "projected_queries": 8
+    }
+  ],
+  "candidates": [
+    {
+      "partition": "2026-01-01",
+      "action": "sort_uniform",
+      "before_files": 12,
+      "predicted_after_files": 4,
+      "virtual_layout": [
+        {
+          "size_bytes": 64806,
+          "lo": 1,
+          "hi": 2500
+        },
+        {
+          "size_bytes": 64806,
+          "lo": 2500,
+          "hi": 5000
+        },
+        {
+          "size_bytes": 64805,
+          "lo": 5000,
+          "hi": 7500
+        },
+        {
+          "size_bytes": 64805,
+          "lo": 7500,
+          "hi": 10000
+        }
+      ],
+      "maintenance_usd": "0.4900",
+      "storage_delta_usd": "0.000001295616912345091501871744792",
+      "fixed_horizon_cost_usd": "0.4900012956169123450915018717",
+      "gross_savings_usd": "0E-19",
+      "net_benefit_usd": "-0.4900012956169123450915018717",
+      "decision": "skip",
+      "query_details": [
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 100
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 14,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 840814,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 200
+              },
+              "event_date": {
+                "lower": "2026-01-01",
+                "type": "date",
+                "upper": "2026-01-01"
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 72,
+          "before_candidate_bytes": 259222,
+          "after_candidate_bytes": 64806,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {},
+            "status": "unfiltered",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 8,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 1035230,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        }
+      ]
+    },
+    {
+      "partition": "2026-01-02",
+      "action": "sort_uniform",
+      "before_files": 12,
+      "predicted_after_files": 4,
+      "virtual_layout": [
+        {
+          "size_bytes": 64646,
+          "lo": 1,
+          "hi": 2500
+        },
+        {
+          "size_bytes": 64646,
+          "lo": 2500,
+          "hi": 5000
+        },
+        {
+          "size_bytes": 64646,
+          "lo": 5000,
+          "hi": 7500
+        },
+        {
+          "size_bytes": 64645,
+          "lo": 7500,
+          "hi": 10000
+        }
+      ],
+      "maintenance_usd": "0.4900",
+      "storage_delta_usd": "0.000001292423127839962641398111979",
+      "fixed_horizon_cost_usd": "0.4900012924231278399626413981",
+      "gross_savings_usd": "0E-19",
+      "net_benefit_usd": "-0.4900012924231278399626413981",
+      "decision": "skip",
+      "query_details": [
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 100
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 14,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 841293,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 200
+              },
+              "event_date": {
+                "lower": "2026-01-01",
+                "type": "date",
+                "upper": "2026-01-01"
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 72,
+          "before_candidate_bytes": 259222,
+          "after_candidate_bytes": 259222,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {},
+            "status": "unfiltered",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 8,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 1035230,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        }
+      ]
+    },
+    {
+      "partition": "2026-01-03",
+      "action": "sort_uniform",
+      "before_files": 12,
+      "predicted_after_files": 4,
+      "virtual_layout": [
+        {
+          "size_bytes": 64655,
+          "lo": 1,
+          "hi": 2500
+        },
+        {
+          "size_bytes": 64655,
+          "lo": 2500,
+          "hi": 5000
+        },
+        {
+          "size_bytes": 64655,
+          "lo": 5000,
+          "hi": 7500
+        },
+        {
+          "size_bytes": 64654,
+          "lo": 7500,
+          "hi": 10000
+        }
+      ],
+      "maintenance_usd": "0.4900",
+      "storage_delta_usd": "0.000001292603059361378351847330729",
+      "fixed_horizon_cost_usd": "0.4900012926030593613783518473",
+      "gross_savings_usd": "0E-19",
+      "net_benefit_usd": "-0.4900012926030593613783518473",
+      "decision": "skip",
+      "query_details": [
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 100
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 14,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 841266,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 200
+              },
+              "event_date": {
+                "lower": "2026-01-01",
+                "type": "date",
+                "upper": "2026-01-01"
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 72,
+          "before_candidate_bytes": 259222,
+          "after_candidate_bytes": 259222,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {},
+            "status": "unfiltered",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 8,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 1035230,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        }
+      ]
+    },
+    {
+      "partition": "2026-01-04",
+      "action": "sort_uniform",
+      "before_files": 12,
+      "predicted_after_files": 4,
+      "virtual_layout": [
+        {
+          "size_bytes": 64702,
+          "lo": 2,
+          "hi": 2501
+        },
+        {
+          "size_bytes": 64702,
+          "lo": 2501,
+          "hi": 5001
+        },
+        {
+          "size_bytes": 64701,
+          "lo": 5001,
+          "hi": 7500
+        },
+        {
+          "size_bytes": 64701,
+          "lo": 7500,
+          "hi": 10000
+        }
+      ],
+      "maintenance_usd": "0.4900",
+      "storage_delta_usd": "0.000001293537703653176625569661458",
+      "fixed_horizon_cost_usd": "0.4900012935377036531766255697",
+      "gross_savings_usd": "0E-19",
+      "net_benefit_usd": "-0.4900012935377036531766255697",
+      "decision": "skip",
+      "query_details": [
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 100
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 14,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 841126,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {
+              "customer_id": {
+                "lower": 100,
+                "type": "integer",
+                "upper": 200
+              },
+              "event_date": {
+                "lower": "2026-01-01",
+                "type": "date",
+                "upper": "2026-01-01"
+              }
+            },
+            "status": "supported",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 72,
+          "before_candidate_bytes": 259222,
+          "after_candidate_bytes": 259222,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        },
+        {
+          "signature": {
+            "constraints": {},
+            "status": "unfiltered",
+            "table": "local.lakedoctor.transactions"
+          },
+          "projected_queries": 8,
+          "before_candidate_bytes": 1035230,
+          "after_candidate_bytes": 1035230,
+          "before_billed_proxy_bytes": 10485760,
+          "after_billed_proxy_bytes": 10485760,
+          "signed_savings_usd": "0E-19"
+        }
+      ]
+    }
+  ],
+  "scope_notes": [
+    {
+      "partition": "2026-01-01",
+      "notes": [
+        "single_output_binpack_not_applicable"
+      ]
+    },
+    {
+      "partition": "2026-01-02",
+      "notes": [
+        "single_output_binpack_not_applicable"
+      ]
+    },
+    {
+      "partition": "2026-01-03",
+      "notes": [
+        "single_output_binpack_not_applicable"
+      ]
+    },
+    {
+      "partition": "2026-01-04",
+      "notes": [
+        "single_output_binpack_not_applicable"
+      ]
+    }
+  ],
+  "limitations": [
+    "Synthetic projected successful-query scenario; no production forecast. Candidate bytes are not physical or billed I/O.",
+    "Assumes declared identity event_date spec 0; no spec evolution, deletes or null sort keys for sort.",
+    "One action at a time; marginal savings are not additive across scopes. Recompute whole-query billing for any combined plan.",
+    "Uniform sort and single-output binpack preserve total compressed bytes. No latency monetization or sampling.",
+    "Illustrative tariffs, assumed maintenance runtime and requests; no real cloud spend."
+  ],
+  "status": "evaluated"
+}

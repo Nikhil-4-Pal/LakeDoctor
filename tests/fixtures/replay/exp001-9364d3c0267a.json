@@ -1,0 +1,273 @@
+{
+  "experiment_id": "EXP-001",
+  "run_id": "9364d3c0267a",
+  "timestamp_utc": "2026-11-30T16:57:19.036806+00:00",
+  "environment": {
+    "python": "3.12.16",
+    "spark": "4.1.3",
+    "iceberg": "1.12.0",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "execution_mode": "local[4]"
+  },
+  "configuration": {
+    "total_rows": 120000,
+    "batch_count": 12,
+    "rows_per_batch": 10000,
+    "target_file_size_bytes": 8388608,
+    "warehouse": "/Users/nikhilpal/Data Engineering/New2/LakeDoctor/warehouse/exp001/9364d3c0267a"
+  },
+  "ingestion_seconds": 3.3103693749872036,
+  "before": {
+    "snapshot_id": 7564296427297794573,
+    "data_file_count": 48,
+    "total_data_bytes": 1035230,
+    "total_records": 120000,
+    "min_file_size_bytes": 21155,
+    "max_file_size_bytes": 22464,
+    "mean_file_size_bytes": 21567.291666666668,
+    "median_file_size_bytes": 21582.0,
+    "files_below_1_mib": 48,
+    "partition_count": 4,
+    "partitions": [
+      {
+        "partition": {
+          "event_date": "2026-01-03"
+        },
+        "file_count": 12,
+        "record_count": 30000
+      },
+      {
+        "partition": {
+          "event_date": "2026-01-04"
+        },
+        "file_count": 12,
+        "record_count": 30000
+      },
+      {
+        "partition": {
+          "event_date": "2026-01-01"
+        },
+        "file_count": 12,
+        "record_count": 30000
+      },
+      {
+        "partition": {
+          "event_date": "2026-01-02"
+        },
+        "file_count": 12,
+        "record_count": 30000
+      }
+    ]
+  },
+  "after": {
+    "snapshot_id": 1063341355660408928,
+    "data_file_count": 4,
+    "total_data_bytes": 934164,
+    "total_records": 120000,
+    "min_file_size_bytes": 230656,
+    "max_file_size_bytes": 238537,
+    "mean_file_size_bytes": 233541.0,
+    "median_file_size_bytes": 232485.5,
+    "files_below_1_mib": 4,
+    "partition_count": 4,
+    "partitions": [
+      {
+        "partition": {
+          "event_date": "2026-01-03"
+        },
+        "file_count": 1,
+        "record_count": 30000
+      },
+      {
+        "partition": {
+          "event_date": "2026-01-04"
+        },
+        "file_count": 1,
+        "record_count": 30000
+      },
+      {
+        "partition": {
+          "event_date": "2026-01-01"
+        },
+        "file_count": 1,
+        "record_count": 30000
+      },
+      {
+        "partition": {
+          "event_date": "2026-01-02"
+        },
+        "file_count": 1,
+        "record_count": 30000
+      }
+    ]
+  },
+  "compaction": {
+    "duration_seconds": 0.3265767910052091,
+    "procedure_metrics": [
+      {
+        "rewritten_data_files_count": 48,
+        "added_data_files_count": 4,
+        "rewritten_bytes_count": 1035230,
+        "failed_data_files_count": 0,
+        "removed_delete_files_count": 0
+      }
+    ]
+  },
+  "file_count_reduction_percent": 91.66666666666666,
+  "queries_before": {
+    "full_scan_aggregation": {
+      "repetitions": 3,
+      "latencies_ms": [
+        118.19641600595787,
+        105.14108400093392,
+        96.04816703358665
+      ],
+      "median_latency_ms": 105.14108400093392,
+      "query_result": [
+        {
+          "transaction_status": "COMPLETED",
+          "row_count": 96000,
+          "revenue": 4802415178
+        },
+        {
+          "transaction_status": "PENDING",
+          "row_count": 12000,
+          "revenue": 600538713
+        },
+        {
+          "transaction_status": "REFUNDED",
+          "row_count": 12000,
+          "revenue": 602688732
+        }
+      ]
+    },
+    "partition_filtered_aggregation": {
+      "repetitions": 3,
+      "latencies_ms": [
+        46.76820803433657,
+        47.05300001660362,
+        45.141083013731986
+      ],
+      "median_latency_ms": 46.76820803433657,
+      "query_result": [
+        {
+          "row_count": 30000,
+          "revenue": 1505560944
+        }
+      ]
+    },
+    "selective_customer_query": {
+      "repetitions": 3,
+      "latencies_ms": [
+        55.153624969534576,
+        56.66708300122991,
+        76.96120801847428
+      ],
+      "median_latency_ms": 56.66708300122991,
+      "query_result": [
+        {
+          "row_count": 1235,
+          "revenue": 60822892
+        }
+      ]
+    }
+  },
+  "queries_after": {
+    "full_scan_aggregation": {
+      "repetitions": 3,
+      "latencies_ms": [
+        50.620874972082675,
+        47.093624947592616,
+        51.51129199657589
+      ],
+      "median_latency_ms": 50.620874972082675,
+      "query_result": [
+        {
+          "transaction_status": "COMPLETED",
+          "row_count": 96000,
+          "revenue": 4802415178
+        },
+        {
+          "transaction_status": "PENDING",
+          "row_count": 12000,
+          "revenue": 600538713
+        },
+        {
+          "transaction_status": "REFUNDED",
+          "row_count": 12000,
+          "revenue": 602688732
+        }
+      ]
+    },
+    "partition_filtered_aggregation": {
+      "repetitions": 3,
+      "latencies_ms": [
+        24.447750009130687,
+        26.332292007282376,
+        23.681708029471338
+      ],
+      "median_latency_ms": 24.447750009130687,
+      "query_result": [
+        {
+          "row_count": 30000,
+          "revenue": 1505560944
+        }
+      ]
+    },
+    "selective_customer_query": {
+      "repetitions": 3,
+      "latencies_ms": [
+        48.87870897073299,
+        37.38966694800183,
+        38.25866698753089
+      ],
+      "median_latency_ms": 38.25866698753089,
+      "query_result": [
+        {
+          "row_count": 1235,
+          "revenue": 60822892
+        }
+      ]
+    }
+  },
+  "query_comparison": {
+    "full_scan_aggregation": {
+      "before_ms": 105.14108400093392,
+      "after_ms": 50.620874972082675,
+      "latency_change_percent": -51.854334151973326,
+      "speedup_ratio": 2.077030159176803,
+      "results_equal": true
+    },
+    "partition_filtered_aggregation": {
+      "before_ms": 46.76820803433657,
+      "after_ms": 24.447750009130687,
+      "latency_change_percent": -47.725707191557376,
+      "speedup_ratio": 1.9129861855127646,
+      "results_equal": true
+    },
+    "selective_customer_query": {
+      "before_ms": 56.66708300122991,
+      "after_ms": 38.25866698753089,
+      "latency_change_percent": -32.48520135278445,
+      "speedup_ratio": 1.4811567538330235,
+      "results_equal": true
+    }
+  },
+  "validation": {
+    "schema_equal": true,
+    "before_count": 120000,
+    "after_count": 120000,
+    "removed_rows": 0,
+    "added_rows": 0,
+    "equivalent": true
+  },
+  "checks": {
+    "fragmentation_created": true,
+    "file_count_reduced": true,
+    "new_snapshot_created": true,
+    "partition_count_preserved": true,
+    "logical_data_preserved": true,
+    "query_results_preserved": true
+  },
+  "passed": true
+}

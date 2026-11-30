@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "kind": "sandbox_execution_validation",
+  "run_id": "dd2ac05071bb",
+  "timestamp_utc": "2026-11-30T21:54:03.032157+00:00",
+  "warehouse": "warehouse/m07/dd2ac05071bb",
+  "table": "local.lakedoctor.sandbox_transactions",
+  "rows": 240000,
+  "target_file_bytes": 1048576,
+  "advisory_sha256": "d9f3d629ce2b68b82cf360f26b20274419957fd80da480a36feb1bd06f00040b",
+  "checks": {
+    "fixture_rows": true,
+    "m06_advisory_rejected": true,
+    "missing_opt_in_rejected": true,
+    "tampered_plan_rejected": true,
+    "stale_plan_rejected": true,
+    "end_to_end_equivalence": true,
+    "main_still_final_snapshot": true,
+    "both_actions_validated": true
+  },
+  "actions": {
+    "binpack": {
+      "plan_sha256": "fd61bb71bf14db3a44f3138dfbe4c8b1458537cb80d8710e2c87a63f6f4b9af0",
+      "before_snapshot": "1459648883124615379",
+      "after_snapshot": "8947368402912037644",
+      "before": {
+        "1": {
+          "files": 12,
+          "bytes": 4741903,
+          "records": 120000,
+          "candidate_bytes_100_200": 4741903
+        },
+        "2": {
+          "files": 12,
+          "bytes": 4746748,
+          "records": 120000,
+          "candidate_bytes_100_200": 4746748
+        }
+      },
+      "after": {
+        "1": {
+          "files": 6,
+          "bytes": 4692253,
+          "records": 120000,
+          "candidate_bytes_100_200": 4692253
+        },
+        "2": {
+          "files": 12,
+          "bytes": 4746748,
+          "records": 120000,
+          "candidate_bytes_100_200": 4746748
+        }
+      },
+      "rewrite_seconds": 0.4673440830083564,
+      "procedure_metrics": [
+        {
+          "rewritten_data_files_count": 12,
+          "added_data_files_count": 6,
+          "rewritten_bytes_count": 4741903,
+          "failed_data_files_count": 0,
+          "removed_delete_files_count": 0
+        }
+      ],
+      "logical_validation": {
+        "schema_equal": true,
+        "before_count": 240000,
+        "after_count": 240000,
+        "removed_rows": 0,
+        "added_rows": 0
+      },
+      "checks": {
+        "new_snapshot": true,
+        "untouched_other_partition": true,
+        "all_target_files_replaced": true,
+        "physical_records_preserved": true,
+        "rewrite_metrics": true,
+        "exact_equivalence": true,
+        "main_still_validated_snapshot": true
+      },
+      "passed": true
+    },
+    "sort": {
+      "plan_sha256": "83d1f2667f6808466bfd44083a860cc8765c0cb117e0c7002c31dae2eab12b26",
+      "before_snapshot": "8947368402912037644",
+      "after_snapshot": "6529155452606449936",
+      "before": {
+        "1": {
+          "files": 6,
+          "bytes": 4692253,
+          "records": 120000,
+          "candidate_bytes_100_200": 4692253
+        },
+        "2": {
+          "files": 12,
+          "bytes": 4746748,
+          "records": 120000,
+          "candidate_bytes_100_200": 4746748
+        }
+      },
+      "after": {
+        "1": {
+          "files": 6,
+          "bytes": 4692253,
+          "records": 120000,
+          "candidate_bytes_100_200": 4692253
+        },
+        "2": {
+          "files": 6,
+          "bytes": 4634591,
+          "records": 120000,
+          "candidate_bytes_100_200": 896874
+        }
+      },
+      "rewrite_seconds": 0.4098379589850083,
+      "procedure_metrics": [
+        {
+          "rewritten_data_files_count": 12,
+          "added_data_files_count": 6,
+          "rewritten_bytes_count": 4746748,
+          "failed_data_files_count": 0,
+          "removed_delete_files_count": 0
+        }
+      ],
+      "logical_validation": {
+        "schema_equal": true,
+        "before_count": 240000,
+        "after_count": 240000,
+        "removed_rows": 0,
+        "added_rows": 0
+      },
+      "checks": {
+        "new_snapshot": true,
+        "untouched_other_partition": true,
+        "all_target_files_replaced": true,
+        "physical_records_preserved": true,
+        "rewrite_metrics": true,
+        "exact_equivalence": true,
+        "main_still_validated_snapshot": true
+      },
+      "passed": true
+    }
+  },
+  "passed": true,
+  "limitations": [
+    "Disposable single-writer local fixture; not M06 economic plan execution.",
+    "Preflight snapshot checks are not atomic compare-and-swap with native procedure commits.",
+    "Native rewrites commit before logical validation; failure stops subsequent actions, not automatic rollback.",
+    "Candidate full-file bytes are metadata proxies, not billed or physical I/O. No cloud validation."
+  ],
+  "initial_snapshot": "1459648883124615379",
+  "initial": {
+    "1": {
+      "files": 12,
+      "bytes": 4741903,
+      "records": 120000,
+      "candidate_bytes_100_200": 4741903
+    },
+    "2": {
+      "files": 12,
+      "bytes": 4746748,
+      "records": 120000,
+      "candidate_bytes_100_200": 4746748
+    }
+  },
+  "rejections": {
+    "m06_advisory_rejected": "advisory plans cannot execute",
+    "missing_opt_in_rejected": "explicit sandbox opt-in required",
+    "tampered_plan_rejected": "plan digest mismatch",
+    "stale_plan_rejected": "stale snapshot"
+  },
+  "final_snapshot": "6529155452606449936",
+  "final": {
+    "1": {
+      "files": 6,
+      "bytes": 4692253,
+      "records": 120000,
+      "candidate_bytes_100_200": 4692253
+    },
+    "2": {
+      "files": 6,
+      "bytes": 4634591,
+      "records": 120000,
+      "candidate_bytes_100_200": 896874
+    }
+  },
+  "final_validation": {
+    "schema_equal": true,
+    "before_count": 240000,
+    "after_count": 240000,
+    "removed_rows": 0,
+    "added_rows": 0
+  }
+}

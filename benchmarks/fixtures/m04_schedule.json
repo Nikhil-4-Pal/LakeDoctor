@@ -1,0 +1,746 @@
+{
+  "table": "local.lakedoctor.transactions",
+  "as_of": "2026-12-01T00:00:00+00:00",
+  "evidence_kind": "synthetic",
+  "config": {
+    "window_days": 7,
+    "half_life_days": 3,
+    "min_usable": 10,
+    "min_coverage": 0.8,
+    "drift_threshold": 0.2
+  },
+  "scenarios": {
+    "stable": {
+      "events": [
+        {
+          "event_id": "stable-000",
+          "query_id": "q01",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-001",
+          "query_id": "q01",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-002",
+          "query_id": "q01",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-003",
+          "query_id": "q01",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-004",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-005",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-006",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-007",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-008",
+          "query_id": "q04",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-009",
+          "query_id": "q04",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-010",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-011",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-012",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-013",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-014",
+          "query_id": "q04",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-015",
+          "query_id": "q04",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-016",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-017",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-018",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-019",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-020",
+          "query_id": "q06",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-021",
+          "query_id": "q06",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-022",
+          "query_id": "q07",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-023",
+          "query_id": "q07",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-024",
+          "query_id": "q01",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-025",
+          "query_id": "q01",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-026",
+          "query_id": "q01",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-027",
+          "query_id": "q01",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-028",
+          "query_id": "q04",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-029",
+          "query_id": "q04",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-030",
+          "query_id": "q04",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-031",
+          "query_id": "q04",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-032",
+          "query_id": "q04",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-033",
+          "query_id": "q04",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-034",
+          "query_id": "q04",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-035",
+          "query_id": "q04",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-036",
+          "query_id": "q04",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-037",
+          "query_id": "q04",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-038",
+          "query_id": "q04",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-039",
+          "query_id": "q04",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-040",
+          "query_id": "q04",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-041",
+          "query_id": "q04",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-042",
+          "query_id": "q04",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-043",
+          "query_id": "q04",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-044",
+          "query_id": "q06",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-045",
+          "query_id": "q06",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-046",
+          "query_id": "q07",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "stable-047",
+          "query_id": "q07",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        }
+      ]
+    },
+    "drift": {
+      "events": [
+        {
+          "event_id": "drift-000",
+          "query_id": "q01",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-001",
+          "query_id": "q01",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-002",
+          "query_id": "q01",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-003",
+          "query_id": "q01",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-004",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-005",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-006",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-007",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-008",
+          "query_id": "q04",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-009",
+          "query_id": "q04",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-010",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-011",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-012",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-013",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-014",
+          "query_id": "q04",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-015",
+          "query_id": "q04",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-016",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-017",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-018",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-019",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-020",
+          "query_id": "q06",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-021",
+          "query_id": "q06",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-022",
+          "query_id": "q07",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-023",
+          "query_id": "q07",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-024",
+          "query_id": "q01",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-025",
+          "query_id": "q01",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-026",
+          "query_id": "q01",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-027",
+          "query_id": "q01",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-028",
+          "query_id": "q01",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-029",
+          "query_id": "q01",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-030",
+          "query_id": "q01",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-031",
+          "query_id": "q01",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-032",
+          "query_id": "q01",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-033",
+          "query_id": "q01",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-034",
+          "query_id": "q01",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-035",
+          "query_id": "q01",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-036",
+          "query_id": "q01",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-037",
+          "query_id": "q01",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-038",
+          "query_id": "q01",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-039",
+          "query_id": "q01",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-040",
+          "query_id": "q01",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-041",
+          "query_id": "q01",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-042",
+          "query_id": "q04",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-043",
+          "query_id": "q04",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-044",
+          "query_id": "q06",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-045",
+          "query_id": "q06",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-046",
+          "query_id": "q07",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "drift-047",
+          "query_id": "q07",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        }
+      ]
+    },
+    "low_coverage": {
+      "events": [
+        {
+          "event_id": "low_coverage-000",
+          "query_id": "q01",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-001",
+          "query_id": "q01",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-002",
+          "query_id": "q01",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-003",
+          "query_id": "q01",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-004",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-005",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-006",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-007",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-008",
+          "query_id": "q04",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-009",
+          "query_id": "q04",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-010",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-011",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-012",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-013",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-014",
+          "query_id": "q04",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-015",
+          "query_id": "q04",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-016",
+          "query_id": "q04",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-017",
+          "query_id": "q04",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-018",
+          "query_id": "q04",
+          "observed_at": "2026-11-17T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-019",
+          "query_id": "q04",
+          "observed_at": "2026-11-18T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-020",
+          "query_id": "q06",
+          "observed_at": "2026-11-19T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-021",
+          "query_id": "q06",
+          "observed_at": "2026-11-20T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-022",
+          "query_id": "q07",
+          "observed_at": "2026-11-21T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-023",
+          "query_id": "q07",
+          "observed_at": "2026-11-22T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-024",
+          "query_id": "q01",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-025",
+          "query_id": "q01",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-026",
+          "query_id": "q04",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-027",
+          "query_id": "q04",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-028",
+          "query_id": "q07",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-029",
+          "query_id": "q07",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-030",
+          "query_id": "q07",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-031",
+          "query_id": "q07",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-032",
+          "query_id": "q07",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-033",
+          "query_id": "q07",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-034",
+          "query_id": "q07",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-035",
+          "query_id": "q07",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-036",
+          "query_id": "q07",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-037",
+          "query_id": "q07",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-038",
+          "query_id": "q07",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-039",
+          "query_id": "q07",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-040",
+          "query_id": "q07",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-041",
+          "query_id": "q07",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-042",
+          "query_id": "q07",
+          "observed_at": "2026-11-24T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-043",
+          "query_id": "q07",
+          "observed_at": "2026-11-25T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-044",
+          "query_id": "q07",
+          "observed_at": "2026-11-26T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-045",
+          "query_id": "q07",
+          "observed_at": "2026-11-27T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-046",
+          "query_id": "q07",
+          "observed_at": "2026-11-28T01:00:00+00:00"
+        },
+        {
+          "event_id": "low_coverage-047",
+          "query_id": "q07",
+          "observed_at": "2026-11-29T01:00:00+00:00"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "illustrative_not_region_verified",
+  "currency": "USD",
+  "region": "unspecified scenario",
+  "unit_convention": "binary units for illustration; verify actual service metering before cloud use",
+  "sources_to_verify": ["https://aws.amazon.com/athena/pricing/", "https://aws.amazon.com/glue/pricing/", "https://aws.amazon.com/s3/pricing/"],
+  "tariff": {
+    "scan_usd_per_unit": "5", "scan_unit_bytes": 1099511627776,
+    "rounding_bytes": 1048576, "minimum_bytes": 10485760,
+    "compute_usd_per_dpu_hour": "0.44", "compute_minimum_seconds": 60,
+    "get_usd_per_1000": "0.0004", "put_usd_per_1000": "0.005",
+    "storage_usd_per_unit_month": "0.023", "storage_unit_bytes": 1073741824,
+    "month_days": 30
+  },
+  "assumptions": {"horizon_days": 30, "retention_days": 7, "cloud_seconds": 1800, "cloud_dpus": 2, "validation_usd": "0.05", "other_usd": "0", "query_gets_before": 0, "query_gets_after": 0, "maintenance_gets": 0, "maintenance_puts": 0, "scales": [1, 1024], "scan_proxy_fractions": ["0.25", "1"]}
+}
