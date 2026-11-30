@@ -1,0 +1,53 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.aws/
+
+# Spark
+spark-warehouse/
+spark-events/
+metastore_db/
+derby.log
+*.log
+
+# Local data and storage
+data/
+warehouse/
+artifacts/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Generated benchmark results
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+
+# Private research documents
+docs/research/*.pdf
