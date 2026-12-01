@@ -1,0 +1,22 @@
+digraph Cloud {
+ graph [rankdir=TB,bgcolor="#FFFFFF",pad="0.25",nodesep="0.32",ranksep="0.43",fontname="DejaVu Sans",labelloc=t,label="LAKEDOCTOR  |  AWS validation topology",fontsize=20,fontcolor="#183047",compound=true];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#53748B",fillcolor="#E9F2F8",fontcolor="#183047",margin="0.16,0.10"];
+ edge [color="#65798B",fontname="DejaVu Sans",fontsize=10,fontcolor="#334B5E",arrowsize=.7];
+ subgraph cluster_local {label="LOCAL MAC  |  Python and Spark";style="rounded";color="#AABBC8";fontname="DejaVu Sans";fontcolor="#334B5E";
+ cli [label="C02 / C04\nSpark + Iceberg AWS bundle\nTemporary credential process"];
+ runner [label="C03 / C04\nBounded Athena query runner"];
+ {rank=same; cli; runner}
+ }
+ subgraph cluster_aws {label="AWS  |  ap-southeast-2";style="rounded";color="#C9A66D";fontname="DejaVu Sans";fontcolor="#785321";
+ glue [label="Glue Data Catalog\nIceberg metadata pointer",fillcolor="#FFF3D8",color="#A17934"];
+ s3 [shape=cylinder,label="Private S3 bucket\nParquet + Iceberg metadata\nQuery results",fillcolor="#FFF3D8",color="#A17934"];
+ ath [label="Athena engine 3\nDedicated workgroup\n1 GiB per-query cutoff",fillcolor="#FFF3D8",color="#A17934"];
+ {rank=same; glue; s3}
+ ath->glue [label="resolve table"]; ath->s3 [label="scan / results"];
+ }
+ cli->glue [label="catalog commits"]; cli->s3 [label="read / write"];
+ runner->ath [label="snapshot-pinned SQL"];
+ evidence [label="Local C02–C04 evidence\nLayouts, equality checks, scan telemetry",fillcolor="#E2F2EB",color="#397B63"];
+ offline [label="C05 / C06 offline analysis\nBilling proxy, calibration, closeout",fillcolor="#E2F2EB",color="#397B63"];
+ cli->evidence [style=dashed,label="rewrite report"]; ath->evidence [style=dashed,label="execution statistics"]; evidence->offline;
+}

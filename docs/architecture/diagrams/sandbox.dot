@@ -1,0 +1,18 @@
+digraph Sandbox {
+ graph [rankdir=TB,bgcolor="#FFFFFF",pad="0.25",nodesep="0.36",ranksep="0.36",fontname="DejaVu Sans",labelloc=t,label="LAKEDOCTOR  |  Native rewrite safety lifecycle",fontsize=20,fontcolor="#183047"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#53748B",fillcolor="#E9F2F8",fontcolor="#183047",margin="0.16,0.10"];
+ edge [color="#65798B",fontname="DejaVu Sans",fontsize=10,fontcolor="#334B5E",arrowsize=.7];
+ adv [label="M06 economic recommendation",fillcolor="#F1F4F7"];
+ reject [label="Reject as execution authority",fillcolor="#FFF3D8",color="#A17934"];
+ opt [label="Explicit sandbox opt-in\nFresh disposable fixture"];
+ bind [label="Single-action plan\nSnapshot + file digest + scope"];
+ check [shape=diamond,label="Preflight\nvalid?",fillcolor="#FFF3D8",color="#A17934"];
+ intent [label="Persist intent\nRecheck current snapshot"];
+ rewrite [label="Native Iceberg binpack or sort\nPartial progress disabled"];
+ validate [shape=diamond,label="Post-commit\nchecks pass?",fillcolor="#FFF3D8",color="#A17934"];
+ success [label="Persist result\nHistorical snapshot retained",fillcolor="#E2F2EB",color="#397B63"];
+ stop [label="Fail stop / inspect\nNo automatic rollback",fillcolor="#FCE9E5",color="#B35643"];
+ note [shape=note,label="Exclusive writer required\nPreflight is not atomic CAS",fillcolor="#F1F4F7",color="#8A9BA9"];
+ {rank=same; adv; opt} {rank=same; reject; bind} {rank=same; check; note} {rank=same; validate; stop}
+ adv->reject; opt->bind; bind->check; check->intent [label="yes"]; check->stop [label="no"]; check->note [style=dotted,arrowhead=none]; intent->rewrite; rewrite->validate; validate->success [label="yes"]; validate->stop [label="no"];
+}

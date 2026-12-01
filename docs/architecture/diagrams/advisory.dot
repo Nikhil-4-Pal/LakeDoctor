@@ -1,0 +1,18 @@
+digraph Advisory {
+ graph [rankdir=TB,bgcolor="#FFFFFF",pad="0.25",nodesep="0.32",ranksep="0.45",fontname="DejaVu Sans",labelloc=t,label="LAKEDOCTOR  |  Read-only advisory architecture",fontsize=20,fontcolor="#183047"];
+ node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=12,color="#53748B",fillcolor="#E9F2F8",fontcolor="#183047",margin="0.16,0.10"];
+ edge [color="#65798B",fontname="DejaVu Sans",fontsize=10,fontcolor="#334B5E",arrowsize=.7];
+ meta [label="Iceberg snapshot\nFile metrics and ranges"];
+ sql [label="SQL statements\nTimestamps and query counts"];
+ diag [label="Diagnostics + layout collection\nSnapshot-bound JSON"];
+ prof [label="SQLGlot analysis + profiling\nCoverage, recency and drift"];
+ store [shape=cylinder,label="DuckDB evidence store\nIdempotent ingestion",fillcolor="#F1F4F7"];
+ gate [shape=diamond,label="Profile\neligible?",fillcolor="#FFF3D8",color="#A17934"];
+ est [label="Counterfactual layout + economics\nCandidate bytes, signed savings,\nwhole-query rounding and minimums"];
+ tariff [label="Tariff assumptions\nMaintenance budget",fillcolor="#F1F4F7"];
+ plan [label="Bounded exact planner\nDisjoint scopes; combined billing"];
+ skip [label="Skip / abstain\nNo authorized rewrite",fillcolor="#FFF3D8",color="#A17934"];
+ rec [label="Read-only recommendation\nSnapshot + input digests\nExecution authorized: false",fillcolor="#E2F2EB",color="#397B63"];
+ {rank=same; meta; sql} {rank=same; diag; prof} {rank=same; store; gate} {rank=same; est; tariff} {rank=same; skip; rec}
+ meta->diag; sql->prof; diag->store [style=dashed]; prof->store [style=dashed]; prof->gate; diag->est; gate->est [label="yes"]; gate->skip [label="no",minlen=2]; tariff->est; tariff->plan [style=dashed]; est->plan; plan->rec [label="positive plan"]; plan->skip [label="nonpositive / limit"];
+}
