@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "kind": "cloud_closeout_evidence",
+  "passed": true,
+  "execution_authorized": false,
+  "cleanup_verified": false,
+  "evidence_sha256": {
+    "fixture": "212f60efb6194bcf951313f670ac37c3c08317d6ebf10d5dab9e2dfa3ec8df34",
+    "baseline": "e0f4e3e06a1124887352ba005a79b1778aa189563fa7759285219cc7d2f9377e",
+    "comparison": "3d4082589c58151f0301669b87d692377496f168834144644b14238ab5e11730",
+    "economics": "c3a474552cc80cbd21ce74e530036e9ed210a0c3b225cbe12e39b698fcdd427c"
+  },
+  "region": "ap-southeast-2",
+  "spark_version": "4.1.3",
+  "iceberg_version": "1.12.0",
+  "format_version": 2,
+  "rows": 240000,
+  "missing_rows": 0,
+  "extra_rows": 0,
+  "native_sorts": 1,
+  "rewrite_seconds": 14.467642666073516,
+  "control_unchanged": true,
+  "historical_snapshot_retained_at_measurement": true,
+  "before_files": 24,
+  "after_files": 20,
+  "before_active_bytes": 17868878,
+  "after_active_bytes": 17518122,
+  "query_executions_before": 15,
+  "query_executions_after": 15,
+  "per_query": [
+    {
+      "query": "full",
+      "candidate_before": 17868878,
+      "candidate_after": 17518122,
+      "candidate_reduction_fraction": 0.019629436162695833,
+      "scan_before": 17834710,
+      "scan_after": 17488524,
+      "scan_reduction_fraction": 0.019410800624176116,
+      "modeled_billable_before": 56623104,
+      "modeled_billable_after": 53477376,
+      "modeled_billable_reduction_fraction": 0.05555555555555555,
+      "median_engine_ms_before": 706,
+      "median_engine_ms_after": 666,
+      "median_total_ms_before": 848,
+      "median_total_ms_after": 796
+    },
+    {
+      "query": "partition",
+      "candidate_before": 8937882,
+      "candidate_after": 8587126,
+      "candidate_reduction_fraction": 0.039243749246186066,
+      "scan_before": 8920798,
+      "scan_after": 8574612,
+      "scan_reduction_fraction": 0.0388066179729661,
+      "modeled_billable_before": 31457280,
+      "modeled_billable_after": 31457280,
+      "modeled_billable_reduction_fraction": 0.0,
+      "median_engine_ms_before": 691,
+      "median_engine_ms_after": 706,
+      "median_total_ms_before": 806,
+      "median_total_ms_after": 879
+    },
+    {
+      "query": "narrow_p1",
+      "candidate_before": 8937882,
+      "candidate_after": 1003042,
+      "candidate_reduction_fraction": 0.8877763210568231,
+      "scan_before": 9217790,
+      "scan_after": 1006338,
+      "scan_reduction_fraction": 0.8908265430217004,
+      "modeled_billable_before": 31457280,
+      "modeled_billable_after": 31457280,
+      "modeled_billable_reduction_fraction": 0.0,
+      "median_engine_ms_before": 687,
+      "median_engine_ms_after": 702,
+      "median_total_ms_before": 841,
+      "median_total_ms_after": 832
+    },
+    {
+      "query": "narrow_p2",
+      "candidate_before": 8930996,
+      "candidate_after": 8930996,
+      "candidate_reduction_fraction": 0.0,
+      "scan_before": 9211079,
+      "scan_after": 9211079,
+      "scan_reduction_fraction": 0.0,
+      "modeled_billable_before": 31457280,
+      "modeled_billable_after": 31457280,
+      "modeled_billable_reduction_fraction": 0.0,
+      "median_engine_ms_before": 953,
+      "median_engine_ms_after": 736,
+      "median_total_ms_before": 1062,
+      "median_total_ms_after": 850
+    },
+    {
+      "query": "global_point",
+      "candidate_before": 17868878,
+      "candidate_after": 9934038,
+      "candidate_reduction_fraction": 0.44405921849150237,
+      "scan_before": 6132615,
+      "scan_after": 4065776,
+      "scan_reduction_fraction": 0.3370240916803028,
+      "modeled_billable_before": 31457280,
+      "modeled_billable_after": 31457280,
+      "modeled_billable_reduction_fraction": 0.0,
+      "median_engine_ms_before": 976,
+      "median_engine_ms_after": 691,
+      "median_total_ms_before": 1081,
+      "median_total_ms_after": 807
+    }
+  ],
+  "economics": {
+    "scan_before": 153950976,
+    "scan_after": 121038987,
+    "scan_reduction_fraction": 0.21378226923355134,
+    "billable_before": 182452224,
+    "billable_after": 179306496,
+    "billable_reduction_fraction": 0.017241379310344827,
+    "modeled_query_cost_before_usd": "0.0008296966552734375",
+    "modeled_query_cost_after_usd": "0.00081539154052734375",
+    "modeled_gross_query_savings_usd": "0.00001430511474609375",
+    "maintenance_cost_measured_usd": null,
+    "actual_net_benefit_usd": null,
+    "decision": "abstain_unmeasured_incremental_cost"
+  },
+  "tariff_assumptions": {
+    "scan_usd_per_tib": "5",
+    "storage_usd_per_gib_month": "0.025",
+    "rounding_bytes": 1048576,
+    "minimum_bytes": 10485760,
+    "month_days": 30,
+    "source": "https://aws.amazon.com/athena/pricing/",
+    "note": "Illustrative rates and binary units; not a verified regional invoice tariff."
+  },
+  "calibration": {
+    "probes": 5,
+    "raw_candidate_mae_bytes": 1238750.6,
+    "baseline_ratio_mae_bytes": 138464.0,
+    "interpretation": "Retrospective transfer of baseline scan/candidate ratios onto observed post-sort layouts, not a prospective layout or scan forecast."
+  },
+  "relative_mae_reduction": 0.8882228593875151,
+  "scenarios": [
+    {
+      "mix": "equal_five_queries",
+      "queries_per_cycle": 5,
+      "counts": {
+        "full": 1,
+        "partition": 1,
+        "narrow_p1": 1,
+        "narrow_p2": 1,
+        "global_point": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.010040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 2106,
+      "break_even_queries": 10530,
+      "net_usd_at_100_cycles": "-0.009563553133048117160797119140625"
+    },
+    {
+      "mix": "equal_five_queries",
+      "queries_per_cycle": 5,
+      "counts": {
+        "full": 1,
+        "partition": 1,
+        "narrow_p1": 1,
+        "narrow_p2": 1,
+        "global_point": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.100040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 20980,
+      "break_even_queries": 104900,
+      "net_usd_at_100_cycles": "-0.099563553133048117160797119140625"
+    },
+    {
+      "mix": "equal_five_queries",
+      "queries_per_cycle": 5,
+      "counts": {
+        "full": 1,
+        "partition": 1,
+        "narrow_p1": 1,
+        "narrow_p2": 1,
+        "global_point": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "1.000040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 209724,
+      "break_even_queries": 1048620,
+      "net_usd_at_100_cycles": "-0.999563553133048117160797119140625"
+    },
+    {
+      "mix": "equal_five_queries",
+      "queries_per_cycle": 5,
+      "counts": {
+        "full": 1,
+        "partition": 1,
+        "narrow_p1": 1,
+        "narrow_p2": 1,
+        "global_point": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.01019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 2140,
+      "break_even_queries": 10700,
+      "net_usd_at_100_cycles": "-0.00972309744916856288909912109375"
+    },
+    {
+      "mix": "equal_five_queries",
+      "queries_per_cycle": 5,
+      "counts": {
+        "full": 1,
+        "partition": 1,
+        "narrow_p1": 1,
+        "narrow_p2": 1,
+        "global_point": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.10019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 21014,
+      "break_even_queries": 105070,
+      "net_usd_at_100_cycles": "-0.09972309744916856288909912109375"
+    },
+    {
+      "mix": "equal_five_queries",
+      "queries_per_cycle": 5,
+      "counts": {
+        "full": 1,
+        "partition": 1,
+        "narrow_p1": 1,
+        "narrow_p2": 1,
+        "global_point": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "1.00019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 209758,
+      "break_even_queries": 1048790,
+      "net_usd_at_100_cycles": "-0.99972309744916856288909912109375"
+    },
+    {
+      "mix": "selective_p1_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "narrow_p1": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.010040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0",
+      "break_even_cycles": null,
+      "break_even_queries": null,
+      "net_usd_at_100_cycles": "-0.010040390291251242160797119140625"
+    },
+    {
+      "mix": "selective_p1_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "narrow_p1": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.100040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0",
+      "break_even_cycles": null,
+      "break_even_queries": null,
+      "net_usd_at_100_cycles": "-0.100040390291251242160797119140625"
+    },
+    {
+      "mix": "selective_p1_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "narrow_p1": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "1.000040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0",
+      "break_even_cycles": null,
+      "break_even_queries": null,
+      "net_usd_at_100_cycles": "-1.000040390291251242160797119140625"
+    },
+    {
+      "mix": "selective_p1_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "narrow_p1": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.01019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0",
+      "break_even_cycles": null,
+      "break_even_queries": null,
+      "net_usd_at_100_cycles": "-0.01019993460737168788909912109375"
+    },
+    {
+      "mix": "selective_p1_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "narrow_p1": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.10019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0",
+      "break_even_cycles": null,
+      "break_even_queries": null,
+      "net_usd_at_100_cycles": "-0.10019993460737168788909912109375"
+    },
+    {
+      "mix": "selective_p1_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "narrow_p1": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "1.00019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0",
+      "break_even_cycles": null,
+      "break_even_queries": null,
+      "net_usd_at_100_cycles": "-1.00019993460737168788909912109375"
+    },
+    {
+      "mix": "full_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "full": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.010040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 2106,
+      "break_even_queries": 2106,
+      "net_usd_at_100_cycles": "-0.009563553133048117160797119140625"
+    },
+    {
+      "mix": "full_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "full": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.100040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 20980,
+      "break_even_queries": 20980,
+      "net_usd_at_100_cycles": "-0.099563553133048117160797119140625"
+    },
+    {
+      "mix": "full_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "full": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "1.000040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 209724,
+      "break_even_queries": 209724,
+      "net_usd_at_100_cycles": "-0.999563553133048117160797119140625"
+    },
+    {
+      "mix": "full_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "full": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.01019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 2140,
+      "break_even_queries": 2140,
+      "net_usd_at_100_cycles": "-0.00972309744916856288909912109375"
+    },
+    {
+      "mix": "full_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "full": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.10019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 21014,
+      "break_even_queries": 21014,
+      "net_usd_at_100_cycles": "-0.09972309744916856288909912109375"
+    },
+    {
+      "mix": "full_only",
+      "queries_per_cycle": 1,
+      "counts": {
+        "full": 1
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "1.00019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 209758,
+      "break_even_queries": 209758,
+      "net_usd_at_100_cycles": "-0.99972309744916856288909912109375"
+    },
+    {
+      "mix": "hot_selective",
+      "queries_per_cycle": 101,
+      "counts": {
+        "full": 1,
+        "narrow_p1": 80,
+        "narrow_p2": 10,
+        "global_point": 10
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.010040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 2106,
+      "break_even_queries": 212706,
+      "net_usd_at_100_cycles": "-0.009563553133048117160797119140625"
+    },
+    {
+      "mix": "hot_selective",
+      "queries_per_cycle": 101,
+      "counts": {
+        "full": 1,
+        "narrow_p1": 80,
+        "narrow_p2": 10,
+        "global_point": 10
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "0.100040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 20980,
+      "break_even_queries": 2118980,
+      "net_usd_at_100_cycles": "-0.099563553133048117160797119140625"
+    },
+    {
+      "mix": "hot_selective",
+      "queries_per_cycle": 101,
+      "counts": {
+        "full": 1,
+        "narrow_p1": 80,
+        "narrow_p2": 10,
+        "global_point": 10
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 7,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.000040390291251242160797119140625",
+      "fixed_horizon_cost_usd": "1.000040390291251242160797119140625",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 209724,
+      "break_even_queries": 21182124,
+      "net_usd_at_100_cycles": "-0.999563553133048117160797119140625"
+    },
+    {
+      "mix": "hot_selective",
+      "queries_per_cycle": 101,
+      "counts": {
+        "full": 1,
+        "narrow_p1": 80,
+        "narrow_p2": 10,
+        "global_point": 10
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.01",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.01019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 2140,
+      "break_even_queries": 216140,
+      "net_usd_at_100_cycles": "-0.00972309744916856288909912109375"
+    },
+    {
+      "mix": "hot_selective",
+      "queries_per_cycle": 101,
+      "counts": {
+        "full": 1,
+        "narrow_p1": 80,
+        "narrow_p2": 10,
+        "global_point": 10
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "0.10",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "0.10019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 21014,
+      "break_even_queries": 2122414,
+      "net_usd_at_100_cycles": "-0.09972309744916856288909912109375"
+    },
+    {
+      "mix": "hot_selective",
+      "queries_per_cycle": 101,
+      "counts": {
+        "full": 1,
+        "narrow_p1": 80,
+        "narrow_p2": 10,
+        "global_point": 10
+      },
+      "horizon_days": 30,
+      "assumed_retention_days": 30,
+      "assumed_other_incremental_cost_usd": "1.00",
+      "modeled_incremental_data_storage_usd": "0.00019993460737168788909912109375",
+      "fixed_horizon_cost_usd": "1.00019993460737168788909912109375",
+      "gross_scan_savings_per_cycle_usd": "0.00000476837158203125",
+      "break_even_cycles": 209758,
+      "break_even_queries": 21185558,
+      "net_usd_at_100_cycles": "-0.99972309744916856288909912109375"
+    }
+  ],
+  "reported_credits_at_measurement_usd": 100.0,
+  "invoice_verified": false,
+  "limitations": [
+    "Credit reporting can lag; no measured cost claim.",
+    "Local compute; one synthetic fixture.",
+    "No Athena queries or maintenance performed.",
+    "One synthetic fixture; aggregate checks are not full row equivalence.",
+    "Athena reported scan bytes are not S3 transfer metrics or invoice charges.",
+    "Billing proxy assumes 1 MiB rounding and 10 MiB minimum per query, not a verified bill; no price applied.",
+    "Credit reporting can lag; no hard aggregate spending cap.",
+    "Three sequential repeats; no cold-cache or independent physical replication claim.",
+    "Single synthetic fixture; one scoped sort; sequential before/after without independent replication.",
+    "Candidate bytes are a metadata proxy; Athena scan bytes are not invoice or S3 transfer measurements.",
+    "Billing proxy is unchanged from C03, not verified charges.",
+    "Local Spark compute; no cloud compute pricing claim.",
+    "No atomic preflight-to-commit CAS; exclusive writer required; no automatic rollback or cleanup.",
+    "One synthetic fixture and five query shapes; ratio transfer is retrospective and unvalidated out of sample.",
+    "No actual invoice, request counts, egress, local compute cost, metadata or validation cost measurements; scenario other cost is an assumption covering all incremental non-data-storage costs, not a measured expense.",
+    "Data-only storage model assumes old files are removed after hypothetical retention; no deletion is authorized.",
+    "Fixed 30-day horizon and repeatable scan volumes assumed; no workload forecast.",
+    "C03/C04 billing proxy uses binary units; no verified invoice arithmetic.",
+    "Offline evidence checks cannot independently prove live AWS execution or original file identities."
+  ]
+}

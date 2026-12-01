@@ -1,0 +1,23 @@
+{
+  "kind": "cloud_cleanup_verification",
+  "passed": true,
+  "checks": {
+    "bucket_absent": true,
+    "database_absent": true,
+    "workgroup_absent": true,
+    "primary_workgroup_present": true
+  },
+  "plan": {
+    "plan": "FREE",
+    "status": "ACTIVE",
+    "reported_remaining_credits": {
+      "amount": 100.0,
+      "unit": "USD"
+    }
+  },
+  "invoice_verified": false,
+  "limitations": [
+    "Checks authenticated account bucket listing and regional catalog/workgroup listings only.",
+    "No invoice evidence; billing may lag."
+  ]
+}
